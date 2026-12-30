@@ -1,0 +1,158 @@
+id: litany-of-loreto
+title: Litany of Loreto
+title_la: Litaniae Lauretanae
+category: litanies
+tags: litany
+also: Litany of the Blessed Virgin Mary; Litany of Our Lady
+source: N. Montani, The St. Gregory Hymnal and Catholic Choir Book (1920); Project Gutenberg 23673; B. Hammer OFM, General Catholic Devotions (Benziger, 1909); Project Gutenberg 33676; Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: Public domain (book); MIT (Divinum Officium)
+note: The books used are of 1909 and 1920, so invocations added later (such as Queen assumed into heaven) are not in it. The Latin has Regina pacis, which the 1909 English does not.
+
+LA: Kyrie eleison.
+Christe eleison.
+Kyrie eleison.
+Christe audi nos.
+EN: Lord, have mercy on us.
+Christ, have mercy on us.
+Lord, have mercy on us.
+Christ, hear us.
+
+LA: Christe exaudi nos.
+Pater de coelis Deus, miserere nobis.
+Fili Redemptor mundi Deus, miserere nobis.
+Spiritus Sancte Deus, miserere nobis.
+EN: Christ, graciously hear us.
+God the Father of heaven, have mercy on us.
+God the Son, Redeemer of the world, have mercy on us.
+God the Holy Ghost, have mercy on us.
+
+LA: Sancta Trinitas unus Deus, miserere nobis.
+Sancta Maria, ora pro nobis.
+Sancta Dei Genitrix, ora pro nobis.
+Sancta Virgo Virginum, ora pro nobis.
+EN: Holy Trinity, one God, have mercy on us.
+Holy Mary, pray for us.
+Holy Mother of God, pray for us.
+Holy Virgin of virgins, pray for us.
+
+LA: Mater Christi, ora pro nobis.
+Mater divinae gratiae, ora pro nobis.
+Mater purissima, ora pro nobis.
+Mater castissima, ora pro nobis.
+EN: Mother of Christ, pray for us.
+Mother of divine grace, pray for us.
+Mother most pure, pray for us.
+Mother most chaste, pray for us.
+
+LA: Mater inviolata, ora pro nobis.
+Mater intemerata, ora pro nobis.
+Mater amabilis, ora pro nobis.
+Mater admirabilis, ora pro nobis.
+EN: Mother inviolate, pray for us.
+Mother undefiled, pray for us.
+Mother most amiable, pray for us.
+Mother most admirable, pray for us.
+
+LA: Mater boni consilii, ora pro nobis.
+Mater Creatoris, ora pro nobis.
+Mater Salvatoris, ora pro nobis.
+Virgo prudentissima, ora pro nobis.
+EN: Mother of good counsel, pray for us.
+Mother of our Creator, pray for us.
+Mother of our Redeemer, pray for us.
+Virgin most prudent, pray for us.
+
+LA: Virgo veneranda, ora pro nobis.
+Virgo praedicanda, ora pro nobis.
+Virgo potens, ora pro nobis.
+Virgo clemens, ora pro nobis.
+EN: Virgin most venerable, pray for us.
+Virgin most renowned, pray for us.
+Virgin most powerful, pray for us.
+Virgin most merciful, pray for us.
+
+LA: Virgo fidelis, ora pro nobis.
+Speculum justitiae, ora pro nobis.
+Sedes sapientiae, ora pro nobis.
+Causa nostrae laetitiae, ora pro nobis.
+EN: Virgin most faithful, pray for us.
+Mirror of justice, pray for us.
+Seat of wisdom, pray for us.
+Cause of our joy, pray for us.
+
+LA: Vas spirituale, ora pro nobis.
+Vas honorabile, ora pro nobis.
+Vas insigne devotionis, ora pro nobis.
+Rosa mystica, ora pro nobis.
+EN: Spiritual vessel, pray for us.
+Vessel of honor, pray for us.
+Singular vessel of devotion, pray for us.
+Mystical rose, pray for us.
+
+LA: Turris Davidica, ora pro nobis.
+Turris eburnea, ora pro nobis.
+Domus aurea, ora pro nobis.
+Foederis arca, ora pro nobis.
+EN: Tower of David, pray for us.
+Tower of ivory, pray for us.
+House of gold, pray for us.
+Ark of the covenant, pray for us.
+
+LA: Janua coeli, ora pro nobis.
+Stella matutina, ora pro nobis.
+Salus infirmorum, ora pro nobis.
+Refugium peccatorum, ora pro nobis.
+EN: Gate of heaven, pray for us.
+Morning star, pray for us.
+Health of the sick, pray for us.
+Refuge of sinners, pray for us.
+
+LA: Consolatrix afflictorum, ora pro nobis.
+Auxilium Christianorum, ora pro nobis.
+Regina Angelorum, ora pro nobis.
+Regina Patriarcharum, ora pro nobis.
+EN: Comforter of the afflicted, pray for us.
+Help of Christians, pray for us.
+Queen of angels, pray for us.
+Queen of patriarchs, pray for us.
+
+LA: Regina Prophetarum, ora pro nobis.
+Regina Apostolorum, ora pro nobis.
+Regina Martyrum, ora pro nobis.
+Regina Confessorum, ora pro nobis.
+EN: Queen of prophets, pray for us.
+Queen of apostles, pray for us.
+Queen of martyrs, pray for us.
+Queen of confessors, pray for us.
+
+LA: Regina Virginum, ora pro nobis.
+Regina Sanctorum omnium, ora pro nobis.
+Regina sine labe originali concepta, ora pro nobis.
+Regina Sacratissimi Rosarii, ora pro nobis.
+EN: Queen of virgins, pray for us.
+Queen of all saints, pray for us.
+Queen conceived without original sin, pray for us.
+Queen of the most holy rosary, pray for us.
+
+Regina Pacis, ora pro nobis.
+
+LA: Agnus Dei, qui tollis peccata mundi, parce nobis, Domine.
+Agnus Dei, qui tollis peccata mundi, exaudi nos, Domine.
+Agnus Dei, qui tollis peccata mundi, miserere nobis.
+EN: Lamb of God, who takest away the sins of the world: Spare us, O Lord.
+Lamb of God, who takest away the sins of the world: Graciously hear us, O Lord.
+Lamb of God, who takest away the sins of the world: Have mercy on us, O Lord.
+
+LA: V. Ora pro nobis, sancta Dei Génetrix.
+R. Ut digni efficiámur promissiónibus Christi.
+EN: V. Pray for us, O Holy Mother of God.
+R. That we may be made worthy of the promises of Christ.
+
+> Let us pray.
+
+LA: Concéde nos fámulos tuos, quǽsumus, Dómine Deus, perpétua mentis et córporis sanitáte gaudére: et, gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia, et ætérna pérfrui lætítia.
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: Grant, we beseech thee, O Lord God, unto all thy servants, that they may remain continually in the enjoyment of soundness both of mind and body, and by the glorious intercession of the Blessed Mary, always a Virgin, may be delivered from present sadness, and enter into the joy of thine eternal gladness.
+Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.
+R. Amen.

@@ -1,0 +1,67 @@
+id: psalm-102
+title: Psalm 102: Bless the Lord, O my soul
+title_la: Benedic, anima mea, Domino
+category: psalms
+also: Psalm 103 (Hebrew numbering); Thanksgiving
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Bénedic, ánima mea, Dómino: * et ómnia, quæ intra me sunt, nómini sancto ejus.
+Bénedic, ánima mea, Dómino: * et noli oblivísci omnes retributiónes ejus.
+EN: Bless the Lord, O my soul: * and let all that is within me bless his holy name.
+Bless the Lord, O my soul, * and never forget all he hath done for thee.
+
+LA: Qui propitiátur ómnibus iniquitátibus tuis: * qui sanat omnes infirmitátes tuas.
+Qui rédimit de intéritu vitam tuam: * qui corónat te in misericórdia et miseratiónibus.
+EN: Who forgiveth all thy iniquities: * who healeth all thy diseases.
+Who redeemeth thy life from destruction: * who crowneth thee with mercy and compassion.
+
+LA: Qui replet in bonis desidérium tuum: * renovábitur ut áquilæ juvéntus tua:
+Fáciens misericórdias Dóminus: * et judícium ómnibus injúriam patiéntibus.
+EN: Who satisfieth thy desire with good things: * thy youth shall be renewed like the eagle’s.
+The Lord doth mercies, * and judgment for all that suffer wrong.
+
+LA: Notas fecit vias suas Móysi, * fíliis Israël voluntátes suas.
+Miserátor, et miséricors Dóminus: * longánimis, et multum miséricors.
+EN: He hath made his ways known to Moses: * his wills to the children of Israel.
+The Lord is compassionate and merciful: * longsuffering and plenteous in mercy.
+
+LA: Non in perpétuum irascétur: * neque in ætérnum comminábitur.
+Non secúndum peccáta nostra fecit nobis: * neque secúndum iniquitátes nostras retríbuit nobis.
+EN: He will not always be angry: * nor will he threaten for ever.
+He hath not dealt with us according to our sins: * nor rewarded us according to our iniquities.
+
+LA: Quóniam secúndum altitúdinem cæli a terra: * corroborávit misericórdiam suam super timéntes se.
+Quantum distat ortus ab occidénte: * longe fecit a nobis iniquitátes nostras.
+EN: For according to the height of the heaven above the earth: * he hath strengthened his mercy towards them that fear him.
+As far as the east is from the west, * so far hath he removed our iniquities from us.
+
+LA: Quómodo miserétur pater filiórum, misértus est Dóminus timéntibus se: * quóniam ipse cognóvit figméntum nostrum.
+Recordátus est quóniam pulvis sumus: * homo, sicut fænum dies ejus, tamquam flos agri sic efflorébit.
+EN: As a father hath compassion on his children, so hath the Lord compassion on them that fear him: * for he knoweth our frame.
+He remembereth that we are dust: * man’s days are as grass, as the flower of the field so shall he flourish.
+
+LA: Quóniam spíritus pertransíbit in illo, et non subsístet: * et non cognóscet ámplius locum suum.
+Misericórdia autem Dómini ab ætérno, * et usque in ætérnum super timéntes eum.
+EN: For the spirit shall pass in him, and he shall not be: * and he shall know his place no more.
+But the mercy of the Lord is from eternity * and unto eternity upon them that fear him:
+
+LA: Et justítia illíus in fílios filiórum, * his qui servant testaméntum ejus:
+Et mémores sunt mandatórum ipsíus, * ad faciéndum ea.
+EN: And his justice unto children’s children, * to such as keep his covenant,
+And are mindful of his commandments * to do them.
+
+LA: Dóminus in cælo parávit sedem suam: * et regnum ipsíus ómnibus dominábitur.
+Benedícite Dómino, omnes Ángeli ejus: * poténtes virtúte, faciéntes verbum illíus, ad audiéndam vocem sermónum ejus.
+EN: The Lord hath prepared his throne in heaven: * and his kingdom shall rule over all.
+Bless the Lord, all ye his angels: * you that are mighty in strength, and execute his word, hearkening to the voice of his orders.
+
+LA: Benedícite Dómino, omnes virtútes ejus: * minístri ejus, qui fácitis voluntátem ejus.
+Benedícite Dómino, ómnia ópera ejus: * in omni loco dominatiónis ejus, bénedic, ánima mea, Dómino.
+EN: Bless the Lord, all ye his hosts: * you ministers of his that do his will.
+Bless the Lord, all his works: * in every place of his dominion, O my soul, bless thou the Lord.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

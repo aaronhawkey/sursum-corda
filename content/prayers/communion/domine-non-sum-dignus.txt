@@ -1,0 +1,12 @@
+id: domine-non-sum-dignus
+title: Lord, I Am Not Worthy
+title_la: Domine, non sum dignus
+category: communion
+also: Say but the word and my soul shall be healed; Before Communion
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+> Three times:
+
+LA: Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea.
+EN: Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed.

@@ -1,0 +1,55 @@
+id: jesu-dulcis-memoria
+title: Jesus, the Very Thought of Thee
+title_la: Jesu dulcis memoria
+category: hymns
+tags: hymn
+also: St Bernard; Holy Name
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Jesu, dulcis memória,
+Dans vera cordis gáudia:
+Sed super mel, et ómnia,
+Ejus dulcis præséntia.
+EN: Jesu, the very thought of thee
+With sweetness fills my breast;
+But sweeter far thy face to see,
+And in thy presence rest.
+
+LA: Nil cánitur suávius,
+Nil audítur jucúndius,
+Nil cogitátur dúlcius,
+Quam Jesus Dei Fílius.
+EN: Nor voice can sing, nor heart can frame,
+Nor can the memory find,
+A sweeter sound than thy blest Name,
+O Saviour of mankind!
+
+LA: Jesu, spes pœniténtibus,
+Quam pius es peténtibus!
+Quam bonus te quæréntibus!
+Sed quid inveniéntibus?
+EN: O Hope of every contrite heart,
+O Joy of all the meek,
+To those who fall, how kind Thou art!
+How good to those who seek!
+
+LA: Nec lingua valet dícere,
+Nec líttera exprímere:
+Expértus potest crédere,
+Quid sit Jesum dilígere.
+EN: But what to those who find? Ah! this
+Nor tongue nor pen can show:
+The love of Jesus, what it is
+None but his loved ones know.
+
+LA: Sis, Jesu, nostrum gáudium,
+Qui es futúrus prǽmium:
+Sit nostra in te glória,
+Per cuncta semper sǽcula.
+Amen.
+EN: Jesu, our only joy be Thou,
+As Thou our prize wilt be;
+Jesu, be Thou our glory now,
+And through eternity.
+Amen.

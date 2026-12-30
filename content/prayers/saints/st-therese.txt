@@ -1,0 +1,15 @@
+id: st-therese
+title: St Therese of the Child Jesus (Collect)
+title_la: Domine, qui dixisti
+category: saints
+also: Little Flower; Lisieux
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Dómine, qui dixísti: Nisi efficiámini sicut párvuli, non intrábitis in regnum cælórum: da nobis, quǽsumus: ita sanctæ Terésiæ Vírginis in humilitáte et simplicitáte cordis vestígia sectári, ut prǽmia consequámur ætérna.
+EN: O Lord, who hast said: Unless you become as little children you shall not enter the kingdom of heaven, grant us, we pray, so to follow, in humility and simplicity of heart, the footsteps of the virgin blessed Theresa, that we may attain to an everlasting reward.
+
+LA: Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: Who livest and reignest with God the Father in the unity of the Holy Spirit, God, world without end.
+R. Amen.

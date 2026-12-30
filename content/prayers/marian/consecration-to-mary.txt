@@ -1,0 +1,9 @@
+id: consecration-to-mary
+title: My Queen, My Mother
+title_la: O Domina mea
+category: marian
+also: Consecration to Our Lady; I give myself entirely to thee
+source: B. Hammer OFM, General Catholic Devotions (Benziger, 1909); Project Gutenberg 33676
+licence: Public domain
+
+My Queen, my Mother! I give myself entirely to thee; and to show my devotion to thee I consecrate to thee this day my eyes, my ears, my mouth, my heart, my whole being, without reserve. Wherefore, good Mother, as I am thine own, keep me, guard me, as thy property and possession.

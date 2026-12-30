@@ -1,0 +1,26 @@
+{
+  "always": ["memorare", "guardian-angel", "st-michael"],
+  "morning": ["morning-prayers-short", "morning-offering", "acts-short"],
+  "noon": ["angelus"],
+  "evening": ["evening-prayers", "act-of-contrition"],
+  "night": ["before-retiring", "visita-quaesumus", "nunc-dimittis"],
+  "weekday": {
+    "sunday": ["rosary-glorious", "te-deum"],
+    "monday": ["rosary-joyful", "come-holy-ghost"],
+    "tuesday": ["rosary-sorrowful", "guardian-angel-prayer"],
+    "wednesday": ["rosary-glorious", "st-joseph-gahan"],
+    "thursday": ["rosary-joyful", "visit-blessed-sacrament"],
+    "friday": ["rosary-sorrowful", "prayer-before-a-crucifix"],
+    "saturday": ["rosary-glorious", "litany-of-loreto"]
+  },
+  "season": {
+    "Advent": ["alma-redemptoris", "o-antiphons"],
+    "Christmastide": ["alma-redemptoris", "litany-infant-jesus"],
+    "Time after Epiphany": ["litany-holy-name"],
+    "Septuagesima": ["ave-regina-caelorum"],
+    "Lent": ["ave-regina-caelorum", "stations-of-the-cross", "seven-penitential-psalms"],
+    "Passiontide": ["ave-regina-caelorum", "stations-of-the-cross", "stabat-mater", "vexilla-regis"],
+    "Eastertide": ["regina-caeli", "victimae-paschali"],
+    "Time after Pentecost": ["salve-regina", "litany-sacred-heart"]
+  }
+}

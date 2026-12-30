@@ -1,0 +1,15 @@
+id: st-raphael
+title: St Raphael the Archangel (Collect)
+title_la: Deus, qui beatum Raphaelem
+category: saints
+also: Travellers; Travel; Tobias
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Deus, qui beátum Raphaélem Archángelum Tobíæ fámulo tuo cómitem dedísti in via: concéde nobis fámulis tuis; ut ejúsdem semper protegámur custódia et muniámur auxílio.
+EN: O God, Who didst give thy blessed Archangel Raphael unto thy servant Tobias to be his fellow wayfarer, grant unto us, thy servants, that the same may ever keep and shield us, help and defend us.
+
+LA: Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.
+R. Amen.

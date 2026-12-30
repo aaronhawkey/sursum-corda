@@ -1,0 +1,10 @@
+id: suscipe
+title: Take, O Lord, and Receive
+title_la: Suscipe, Domine
+category: daily
+also: Prayer of St Ignatius; Suscipe; Self-offering
+source: N. Montani, The St. Gregory Hymnal and Catholic Choir Book (1920); Project Gutenberg 23673; B. Hammer OFM, General Catholic Devotions (Benziger, 1909); Project Gutenberg 33676
+licence: Public domain
+
+LA: Suscipe Domine, universam libertatem meam, Accipe memoriam intellectum atque voluntatem omnem. Quidquid habeo vel possideo mihi largitus es: id tibi totum restituo, ac tuae prorsus voluntati trado gubernandum. Amorem tui solum cum gratia tua mihi dones et dives sum satis nec aliud quid quam ultra posco.
+EN: Take, O Lord, and receive all my liberty, my memory, my understanding, and my whole will. Thou hast given me all that I am and all that I possess; I surrender it all to Thee that Thou mayest dispose of it according to Thy will. Give me only Thy love and Thy grace; with these I will be rich enough, and will have no more to desire.

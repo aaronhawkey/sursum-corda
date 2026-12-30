@@ -1,0 +1,73 @@
+id: adoro-te
+title: Adoro Te Devote
+title_la: Adoro te devote
+category: eucharist
+tags: hymn
+also: Godhead here in hiding; St Thomas Aquinas
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Adóro te devóte, latens Déitas,
+Quæ sub his figúris vere látitas:
+Tibi se cor meum totum súbjicit,
+Quia, te contémplans, totum déficit.
+EN: Godhead here in hiding, whom I do adore,
+Masked by these bare shadows, shape and nothing more,
+See, Lord, at thy service low lies here a heart
+Lost, all lost in wonder at the God thou art.
+
+LA: Visus, tactus, gustus in te fállitur,
+Sed audítu solo tuto créditur:
+Credo, quidquid dixit Dei Fílius,
+Nil hoc verbo Veritátis vérius.
+EN: Seeing, touching, tasting are in thee deceived:
+How says trusty hearing? that shall be believed;
+What God's Son has told me, take for truth I do;
+Truth himself speaks truly or there's nothing true.
+
+LA: In Cruce latébat sola Déitas,
+At hic latet simul et humánitas;
+Ambo tamen credens atque cónfitens,
+Peto, quod petívit latro pænitens.
+EN: On the cross thy godhead made no sign to men,
+Here thy very manhood steals from human ken:
+Both are my confession, both are my belief,
+And I pray the prayer of the dying thief.
+
+LA: Plagas, sicut Thomas, non intúeor,
+Deum tamen meum te confíteor:
+Fac me tibi semper magis crédere,
+In te spem habére, te dilígere.
+EN: I am not like Thomas, wounds I cannot see,
+But can plainly call thee Lord and God as he;
+Let me to a deeper faith daily nearer move,
+Daily make me harder hope and dearer love.
+
+LA: O memoriále mortis Dómini,
+Panis vivus, vitam præstans hómini,
+Præsta meæ menti de te vívere,
+Et te illi semper dulce sápere.
+EN: O thou our reminder of Christ crucified,
+Living Bread, the life of us for whom he died,
+Lend this life to me then: feed and feast my mind,
+There be thou the sweetness man was meant to find.
+
+LA: Pie pellicáne, Jesu Dómine,
+Me immúndum munda tuo Sánguine,
+Cujus una stilla salvum fácere
+Totum mundum quit ab omni scélere.
+EN: Bring the tender tale true of the Pelican;
+Bathe me, Jesu Lord, in what thy bosom ran---
+Blood whereof a single drop has power to win
+All the world forgiveness of its world of sin.
+
+LA: Jesu, quem velátum nunc aspício,
+Oro, fiat illud, quod tam sítio:
+Ut, te reveláta cernens fácie,
+Visu sim beátus tuæ glóriæ.
+Amen.
+EN: Jesu, whom I look at shrouded here below,
+I beseech thee send me what I thirst for so,
+Some day to gaze on thee face to face in light
+And be blest for ever with thy glory's sight.
+Amen.

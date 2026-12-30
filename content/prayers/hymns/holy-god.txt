@@ -1,0 +1,30 @@
+id: holy-god
+title: Holy God, We Praise Thy Name
+category: hymns
+tags: hymn
+also: Te Deum hymn
+source: N. Montani, The St. Gregory Hymnal and Catholic Choir Book (1920); Project Gutenberg 23673
+licence: Public domain
+
+Holy God, we praise Thy Name,
+Lord of all, we bow before Thee;
+All on earth Thy sceptre claim;
+All in heav'n above adore Thee,
+Infinite Thy vast domain,
+Everlasting is Thy reign,
+
+Hark! The loud celestial hymn,
+Angel choirs above are raising!
+Cherubim and Seraphim
+In unceasing chorus praising;
+Fill the Heav'ns with sweet accord;
+Holy, holy, holy Lord!
+
+Holy Father, Holy Son,
+Holy Spirit, Three we name Thee,
+While in essence only One,
+Undivided God we claim Thee;
+And adoring bend the knee,
+While we own the mystery.
+
+Copyright 1920 by N. A. M.

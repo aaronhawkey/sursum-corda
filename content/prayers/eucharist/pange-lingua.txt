@@ -1,0 +1,97 @@
+id: pange-lingua
+title: Pange Lingua with Tantum Ergo
+title_la: Pange lingua gloriosi; Tantum ergo Sacramentum
+category: eucharist
+tags: hymn
+also: Sing my tongue the Saviour's glory; Down in adoration falling; Benediction
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Pange, lingua, gloriósi
+Córporis mystérium,
+Sanguinísque pretiósi,
+Quem in mundi prétium
+Fructus ventris generósi
+Rex effúdit géntium.
+EN: Sing, my tongue, the Saviour's glory,
+Of his flesh the mystery sing;
+Of the blood, all price exceeding,
+Shed by our immortal King,
+Destined, for the world's redemption,
+From a noble womb to spring.
+
+LA: Nobis datus, nobis natus
+Ex intácta Vírgine,
+Et in mundo conversátus,
+Sparso verbi sémine,
+Sui moras incolátus
+Miro clausit órdine.
+EN: Of a pure and spotless Virgin
+Born for us on earth below,
+He, as man, with man conversing,
+Stayed, the seeds of truth to sow;
+Then he closed in solemn order
+Wondrously his life of woe.
+
+LA: In suprémæ nocte cenæ
+Recúmbens cum frátribus,
+Observáta lege plene
+Cibis in legálibus,
+Cibum turbæ duodénæ
+Se dat suis mánibus.
+EN: On the night of that last supper
+Seated with his chosen band,
+He, the paschal victim eating,
+First fulfills the law's command:
+Then as food to all his brethren
+Gives himself with his own hand.
+
+LA: Verbum caro, panem verum
+Verbo carnem éfficit;
+Fitque sanguis Christi merum:
+Et si sensus déficit,
+Ad firmándum cor sincérum
+Sola fides súfficit.
+EN: Word made flesh, the bread of nature
+By his word to flesh he turns;
+Wine into his blood he changes:
+What though sense no change discerns?
+Only be the heart in earnest,
+Faith her lesson quickly learns.
+
+LA: Tantum ergo Sacraméntum
+Venerémur cérnui:
+Et antíquum documéntum
+Novo cedat rítui:
+Præstet fides suppleméntum
+Sénsuum deféctui.
+EN: Down in adoration falling,
+Lo! the sacred Host we hail;
+Lo! o'er ancient forms departing,
+Newer rites of grace prevail;
+Faith for all defects supplying,
+Where the feeble senses fail.
+
+LA: Genitóri, Genitóque
+Laus et jubilátio,
+Salus, honor, virtus quoque
+Sit et benedíctio:
+Procedénti ab utróque
+Compar sit laudátio.
+Amen.
+EN: To the everlasting Father,
+And the Son who reigns on high,
+With the Holy Ghost proceeding
+Forth from each eternally,
+Be salvation, honour, blessing,
+Might, and endless majesty.
+Amen.
+
+## Prayer
+
+LA: Deus, qui nobis sub Sacraménto mirábili passiónis tuæ memóriam reliquísti: tríbue, quǽsumus, ita nos Córporis, et Sánguinis tui sacra mystéria venerári; ut redemptiónis tuæ fructum in nobis júgiter sentiámus:
+Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: O God, under a marvelous sacrament you have left us the memorial of thy Passion; grant us, we beseech thee, so to venerate the sacred mysteries of thy Body and Blood, that we may ever perceive within us the fruit of thy Redemption.
+Who livest and reignest with God the Father in the unity of the Holy Spirit, God, world without end.
+R. Amen.

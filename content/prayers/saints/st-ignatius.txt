@@ -1,0 +1,15 @@
+id: st-ignatius
+title: St Ignatius of Loyola (Collect)
+title_la: Deus, qui ad majorem tui nominis
+category: saints
+also: Jesuit
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Deus, qui ad majórem tui nóminis glóriam propagándam, novo per beátum Ignátium subsídio militántem Ecclésiam roborásti: concéde; ut, ejus auxílio et imitatióne certántes in terris, coronári cum ipso mereámur in cælis.
+EN: O God, Who, to spread abroad the greater glory of Thy name through St. Ignatius, strengthened the Church militant with new power; grant that we, who are struggling on earth, may, by his help and after his example, be found worthy to be crowned with him in heaven.
+
+LA: Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.
+R. Amen.

@@ -1,0 +1,19 @@
+Sursum Corda: where the texts and chant come from
+
+App: AGPL-3.0-or-later. It is a plugin for KOReader, which is AGPL-3.0.
+
+Latin Mass and Divine Office, and some of the prayers: the Divinum Officium project,
+https://github.com/DivinumOfficium/divinum-officium, MIT licence (divinum-officium-MIT.txt).
+That project does not say who made each English translation, and this has not been traced further.
+
+Other prayers and the devotional books: books in the public domain in the United States, by way of
+Project Gutenberg's transcriptions. They may still be under copyright in some other countries.
+
+Chant: engraved from the GregoBase transcriptions (https://gregobase.selapa.net, CC0) by way of
+https://github.com/bbloomf/jgabc (Unlicense), of the Graduale Romanum and Liber Usualis of 1961.
+
+New Mass readings: not included. They are under copyright (Confraternity of Christian Doctrine; ICEL).
+When you ask for them, the app saves your own copy from the US bishops' site, bible.usccb.org.
+
+The source and licence of every prayer: content/SOURCES.md in the project's repository.
+This is a volunteer project. It is not an official liturgical book and has no Church approval.

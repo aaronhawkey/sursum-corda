@@ -1,0 +1,8 @@
+id: guardian-angel-prayer
+title: Prayer to the Guardian Angel
+category: saints
+also: Angel guardian
+source: A. A. Lings, Our Monthly Devotions (Benziger, 1899); Project Gutenberg 50739
+licence: Public domain
+
+Angel of God, who art my guardian, enlighten, guard, direct, and govern me, who have been committed to thee by the supernal clemency. Amen.

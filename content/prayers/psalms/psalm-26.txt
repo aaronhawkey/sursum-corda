@@ -1,0 +1,62 @@
+id: psalm-26
+title: Psalm 26: The Lord is my light
+title_la: Dominus illuminatio mea
+category: psalms
+also: Psalm 27 (Hebrew numbering); Courage
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Dóminus illuminátio mea, et salus mea, * quem timébo?
+Dóminus protéctor vitæ meæ, * a quo trepidábo?
+EN: The Lord is my light and my salvation, * whom shall I fear?
+The Lord is the protector of my life: * of whom shall I be afraid?
+
+LA: Dum apprópiant super me nocéntes, * ut edant carnes meas:
+Qui tríbulant me inimíci mei, * ipsi infirmáti sunt, et cecidérunt.
+EN: Whilst the wicked draw near against me, * to eat my flesh.
+My enemies that trouble me, * have themselves been weakened, and have fallen.
+
+LA: Si consístant advérsum me castra, * non timébit cor meum.
+Si exsúrgat advérsum me prǽlium, * in hoc ego sperábo.
+EN: If armies in camp should stand together against me, * my heart shall not fear.
+If a battle should rise up against me, * in this will I be confident.
+
+LA: Unam pétii a Dómino, hanc requíram, * ut inhábitem in domo Dómini ómnibus diébus vitæ meæ:
+Ut vídeam voluptátem Dómini, * et vísitem templum ejus.
+EN: One thing I have asked of the Lord, this will I seek after; * that I may dwell in the house of the Lord all the days of my life.
+That I may see the delight of the Lord, * and may visit his temple.
+
+LA: Quóniam abscóndit me in tabernáculo suo: * in die malórum protéxit me in abscóndito tabernáculi sui.
+In petra exaltávit me: * et nunc exaltávit caput meum super inimícos meos.
+EN: For he hath hidden me in his tabernacle; * in the day of evils, he hath protected me in the secret place of his tabernacle.
+He hath exalted me upon a rock: * and now he hath lifted up my head above my enemies.
+
+LA: Circuívi, et immolávi in tabernáculo ejus hóstiam vociferatiónis: * cantábo, et psalmum dicam Dómino.
+Exáudi, Dómine, vocem meam, qua clamávi ad te: * miserére mei, et exáudi me.
+EN: I have gone round, and have offered up in his tabernacle a sacrifice of jubilation: * I will sing, and recite a psalm to the Lord.
+Hear, O Lord, my voice, with which I have cried to thee: * have mercy on me and hear me.
+
+LA: Tibi dixit cor meum, exquisívit te fácies mea: * fáciem tuam, Dómine, requíram.
+Ne avértas fáciem tuam a me: * ne declínes in ira a servo tuo.
+EN: My heart hath said to thee: My face hath sought thee: * thy face, O Lord, will I still seek.
+Turn not away thy face from me; * decline not in thy wrath from thy servant.
+
+LA: Adjútor meus esto: * ne derelínquas me, neque despícias me, Deus, salutáris meus.
+Quóniam pater meus, et mater mea dereliquérunt me: * Dóminus autem assúmpsit me.
+EN: Be thou my helper, * forsake me not; do not thou despise me, O God my Saviour.
+For my father and my mother have left me: * but the Lord hath taken me up.
+
+LA: Legem pone mihi, Dómine, in via tua: * et dírige me in sémitam rectam propter inimícos meos.
+Ne tradíderis me in ánimas tribulántium me: * quóniam insurrexérunt in me testes iníqui, et mentíta est iníquitas sibi.
+EN: Set me, O Lord, a law in thy way, * and guide me in the right path, because of my enemies.
+Deliver me not over to the will of them that trouble me; * for unjust witnesses have risen up against me; and iniquity hath lied to itself.
+
+LA: Credo vidére bona Dómini * in terra vivéntium.
+Exspécta Dóminum, viríliter age: * et confortétur cor tuum, et sústine Dóminum.
+EN: I believe to see the good things of the Lord * in the land of the living.
+Expect the Lord, do manfully, * and let thy heart take courage, and wait thou for the Lord.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

@@ -1,0 +1,52 @@
+id: psalm-41
+title: Psalm 41: As the hart panteth
+title_la: Quemadmodum desiderat cervus
+category: psalms
+also: Psalm 42 (Hebrew numbering); Longing for God
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Quemádmodum desíderat cervus ad fontes aquárum: * ita desíderat ánima mea ad te, Deus.
+Sitívit ánima mea ad Deum fortem vivum: * quando véniam, et apparébo ante fáciem Dei?
+EN: As the hart panteth after the fountains of water; * so my soul panteth after thee, O God.
+My soul hath thirsted after the strong living God; * when shall I come and appear before the face of God?
+
+LA: Fuérunt mihi lácrimæ meæ panes die ac nocte: * dum dícitur mihi cotídie: Ubi est Deus tuus?
+Hæc recordátus sum, et effúdi in me ánimam meam: * quóniam transíbo in locum tabernáculi admirábilis, usque ad domum Dei.
+EN: My tears have been my bread day and night, * whilst it is said to me daily: Where is thy God?
+These things I remembered, and poured out my soul in me: * for I shall go over into the place of the wonderful tabernacle, even to the house of God:
+
+LA: In voce exsultatiónis, et confessiónis: * sonus epulántis.
+Quare tristis es, ánima mea? * et quare contúrbas me?
+EN: With the voice of joy and praise; * the noise of one feasting.
+Why art thou sad, O my soul? * and why dost thou trouble me?
+
+LA: Spera in Deo, quóniam adhuc confitébor illi: * salutáre vultus mei, et Deus meus.
+Ad meípsum ánima mea conturbáta est: * proptérea memor ero tui de terra Jordánis, et Hermóniim a monte módico.
+EN: Hope in God, for I will still give praise to him: * the salvation of my countenance, and my God.
+My soul is troubled within myself: * therefore will I remember thee from the land of Jordan and Hermoniim, from the little hill.
+
+LA: Abýssus abýssum ínvocat, * in voce cataractárum tuárum.
+Ómnia excélsa tua, et fluctus tui * super me transiérunt.
+EN: Deep calleth on deep, * at the noise of thy flood-gates.
+All thy heights and thy billows * have passed over me.
+
+LA: In die mandávit Dóminus misericórdiam suam: * et nocte cánticum ejus.
+Apud me orátio Deo vitæ meæ, * dicam Deo: Suscéptor meus es.
+EN: In the daytime the Lord hath commanded his mercy; * and a canticle to him in the night.
+With me is prayer to the God of my life. * I will say to God: Thou art my support.
+
+LA: Quare oblítus es mei? * et quare contristátus incédo, dum afflígit me inimícus?
+Dum confringúntur ossa mea, * exprobravérunt mihi qui tríbulant me inimíci mei.
+EN: Why hast thou forgotten me? * and why go I mourning, whilst my enemy afflicteth me?
+Whilst my bones are broken, * my enemies who trouble me have reproached me;
+
+LA: Dum dicunt mihi per síngulos dies: Ubi est Deus tuus? * quare tristis es, ánima mea? et quare contúrbas me?
+Spera in Deo, quóniam adhuc confitébor illi: * salutáre vultus mei, et Deus meus.
+EN: Whilst they say to me day by day: Where is thy God? * Why art thou cast down, O my soul? and why dost thou disquiet me?
+Hope thou in God, for I will still give praise to him: * the salvation of my countenance, and my God.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

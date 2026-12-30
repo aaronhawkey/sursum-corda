@@ -1,0 +1,40 @@
+id: psalm-45
+title: Psalm 45: Our God is our refuge
+title_la: Deus noster refugium
+category: psalms
+also: Psalm 46 (Hebrew numbering); Trouble; Be still
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Deus noster refúgium, et virtus: * adjútor in tribulatiónibus, quæ invenérunt nos nimis.
+Proptérea non timébimus dum turbábitur terra: * et transferéntur montes in cor maris.
+EN: Our God is our refuge and strength: * a helper in troubles, which have found us exceedingly.
+Therefore we will not fear, when the earth shall be troubled; * and the mountains shall be removed into the heart of the sea.
+
+LA: Sonuérunt, et turbátæ sunt aquæ eórum: * conturbáti sunt montes in fortitúdine ejus.
+Flúminis ímpetus lætíficat civitátem Dei: * sanctificávit tabernáculum suum Altíssimus.
+EN: Their waters roared and were troubled: * the mountains were troubled with his strength.
+The stream of the river maketh the city of God joyful: * the most High hath sanctified his own tabernacle.
+
+LA: Deus in médio ejus, non commovébitur: * adjuvábit eam Deus mane dilúculo.
+Conturbátæ sunt gentes, et inclináta sunt regna: * dedit vocem suam, mota est terra.
+EN: God is in the midst thereof, it shall not be moved: * God will help it in the morning early.
+Nations were troubled, and kingdoms were bowed down: * he uttered his voice, the earth trembled.
+
+LA: Dóminus virtútum nobíscum: * suscéptor noster Deus Jacob.
+Veníte, et vidéte ópera Dómini, quæ pósuit prodígia super terram: * áuferens bella usque ad finem terræ.
+EN: The Lord of armies is with us: * the God of Jacob is our protector.
+Come and behold ye the works of the Lord: what wonders he hath done upon earth, * making wars to cease even to the end of the earth.
+
+LA: Arcum cónteret, et confrínget arma: * et scuta combúret igni.
+Vacáte, et vidéte quóniam ego sum Deus: * exaltábor in géntibus, et exaltábor in terra.
+EN: He shall destroy the bow, and break the weapons: * and the shield he shall burn in the fire.
+Be still and see that I am God; * I will be exalted among the nations, and I will be exalted in the earth.
+
+LA: Dóminus virtútum nobíscum: * suscéptor noster Deus Jacob.
+EN: The Lord of armies is with us: * the God of Jacob is our protector.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

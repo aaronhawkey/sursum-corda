@@ -1,0 +1,8 @@
+id: at-confession
+title: How to Go to Confession
+category: confession
+also: Bless me Father for I have sinned; Rite of confession
+source: W. Gahan OSA, The Complete Manual of Catholic Piety (Dublin, James Duffy, 1844); Project Gutenberg 62988
+licence: Public domain
+
+Begin by devoutly making the sign of the cross, ✠ saying at the same time, _Bless me, O Father, for I have sinned_. Then repeat the _Confiteor_, or "I confess to the Almighty," &c. till you come to the words, "_through my fault,_" at which strike your breast, glowing with compunction, like the humble publican in the gospel; and so proceed to accuse yourself with candour and sincerity, telling first how long it is since you were last at confession, whether you were then absolved, (a circumstance of the utmost importance, which many are too negligent in attending to,) and whether you performed your penance. Having confessed all the sins you can remember, listen with docility to your confessor, whilst he endeavours to excite you to contrition, and prescribes the various means, either of atoning for the sins you have confessed, or of preventing future relapses.

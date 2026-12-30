@@ -1,0 +1,52 @@
+id: psalm-90
+title: Psalm 90: He that dwelleth in the aid of the Most High
+title_la: Qui habitat
+category: psalms
+also: Psalm 91 (Hebrew numbering); Protection; Danger; Compline
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Qui hábitat in adjutório Altíssimi, * in protectióne Dei cæli commorábitur.
+Dicet Dómino: Suscéptor meus es tu, et refúgium meum: * Deus meus sperábo in eum.
+EN: He that dwelleth in the aid of the most High, * shall abide under the protection of the God of Jacob.
+He shall say to the Lord: Thou art my protector, and my refuge: * my God, in him will I trust.
+
+LA: Quóniam ipse liberávit me de láqueo venántium, * et a verbo áspero.
+Scápulis suis obumbrábit tibi: * et sub pennis ejus sperábis.
+EN: For he hath delivered me from the snare of the hunters: * and from the sharp word.
+He will overshadow thee with his shoulders: * and under his wings thou shalt trust.
+
+LA: Scuto circúmdabit te véritas ejus: * non timébis a timóre noctúrno,
+A sagítta volánte in die, a negótio perambulánte in ténebris: * ab incúrsu, et dæmónio meridiáno.
+EN: His truth shall compass thee with a shield: * thou shalt not be afraid of the terror of the night.
+Of the arrow that flieth in the day, of the business that walketh about in the dark: * of invasion, or of the noonday devil.
+
+LA: Cadent a látere tuo mille, et decem míllia a dextris tuis: * ad te autem non appropinquábit.
+Verúmtamen óculis tuis considerábis: * et retributiónem peccatórum vidébis.
+EN: A thousand shall fall at thy side, and ten thousand at thy right hand: * but it shall not come nigh thee.
+But thou shalt consider with thy eyes: * and shalt see the reward of the wicked.
+
+LA: Quóniam tu es, Dómine, spes mea: * Altíssimum posuísti refúgium tuum.
+Non accédet ad te malum: * et flagéllum non appropinquábit tabernáculo tuo.
+EN: Because thou, O Lord, art my hope: * thou hast made the most High thy refuge.
+There shall no evil come to thee: * nor shall the scourge come near thy dwelling.
+
+LA: Quóniam Ángelis suis mandávit de te: * ut custódiant te in ómnibus viis tuis.
+In mánibus portábunt te: * ne forte offéndas ad lápidem pedem tuum.
+EN: For he hath given his angels charge over thee; * to keep thee in all thy ways.
+In their hands they shall bear thee up: * lest thou dash thy foot against a stone.
+
+LA: Super áspidem, et basilíscum ambulábis: * et conculcábis leónem et dracónem.
+Quóniam in me sperávit, liberábo eum: * prótegam eum, quóniam cognóvit nomen meum.
+EN: Thou shalt walk upon the asp and the basilisk: * and thou shalt trample under foot the lion and the dragon.
+Because he hoped in me I will deliver him: * I will protect him because he hath known my name.
+
+LA: Clamábit ad me, et ego exáudiam eum: cum ipso sum in tribulatióne: * erípiam eum et glorificábo eum.
+Longitúdine diérum replébo eum: * et osténdam illi salutáre meum.
+EN: He shall cry to me, and I will hear him: I am with him in tribulation, * I will deliver him, and I will glorify him.
+I will fill him with length of days; * and I will shew him my salvation.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

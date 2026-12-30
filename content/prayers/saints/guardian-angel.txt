@@ -1,0 +1,13 @@
+id: guardian-angel
+title: Angel of God
+title_la: Angele Dei
+category: saints
+tags: basic
+also: Guardian angel prayer; My guardian dear
+source: B. Hammer OFM, General Catholic Devotions (Benziger, 1909); Project Gutenberg 33676
+licence: Public domain
+
+Angel of God, my guardian dear,
+To whom His love committed me here,
+Ever this day be at my side,
+To light and guard, to rule and guide! Amen.

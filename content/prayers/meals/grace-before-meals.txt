@@ -1,0 +1,15 @@
+id: grace-before-meals
+title: Grace Before Meals
+title_la: Benedic, Domine, nos
+category: meals
+tags: basic
+also: Bless us O Lord and these thy gifts; Blessing of food
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Orémus.
+Benedic, Domine, nos, et hæc tua dona, quæ de tua largitate sumus sumpturi. Per Christum Dominum nostrum,
+R. Amen.
+EN: Let us pray.
+Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty. Through Christ our Lord.
+R. Amen.

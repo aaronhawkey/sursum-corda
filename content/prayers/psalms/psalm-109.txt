@@ -1,0 +1,32 @@
+id: psalm-109
+title: Psalm 109: The Lord said to my Lord
+title_la: Dixit Dominus
+category: psalms
+also: Psalm 110 (Hebrew numbering); Vespers
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Dixit Dóminus Dómino meo: * Sede a dextris meis:
+Donec ponam inimícos tuos, * scabéllum pedum tuórum.
+EN: The Lord said to my Lord: * Sit thou at my right hand:
+Until I make thy enemies * thy footstool.
+
+LA: Virgam virtútis tuæ emíttet Dóminus ex Sion: * domináre in médio inimicórum tuórum.
+Tecum princípium in die virtútis tuæ in splendóribus sanctórum: * ex útero ante lucíferum génui te.
+EN: The Lord will send forth the sceptre of thy power out of Sion: * rule thou in the midst of thy enemies.
+With thee is the principality in the day of thy strength: in the brightness of the saints: * from the womb before the day star I begot thee.
+
+LA: Jurávit Dóminus, et non pœnitébit eum: * Tu es sacérdos in ætérnum secúndum órdinem Melchísedech.
+Dóminus a dextris tuis, * confrégit in die iræ suæ reges.
+EN: The Lord hath sworn, and he will not repent: * Thou art a priest for ever according to the order of Melchisedech.
+The Lord at thy right hand * hath broken kings in the day of his wrath.
+
+LA: Judicábit in natiónibus, implébit ruínas: * conquassábit cápita in terra multórum.
+De torrénte in via bibet: * proptérea exaltábit caput.
+EN: He shall judge among nations, he shall fill ruins: * he shall crush the heads in the land of many.
+He shall drink of the torrent in the way: * therefore shall he lift up the head.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

@@ -1,0 +1,194 @@
+id: lauda-sion
+title: Lauda Sion
+title_la: Lauda Sion Salvatorem; Ecce panis angelorum
+category: eucharist
+tags: hymn
+also: Sion lift thy voice and sing; Corpus Christi sequence
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Lauda, Sion, Salvatórem,
+lauda ducem et pastórem
+in hymnis et cánticis.
+EN: O Sion, thy Redeemer praising,
+Songs of joy to Him upraising,
+Laud thy Pastor and thy Guide:
+
+LA: Quantum potes, tantum aude:
+quia major omni laude,
+nec laudáre súfficis.
+EN: Swell thy notes most high and daring;
+For His praise is past declaring,
+And thy loftiest powers beside.
+
+LA: Laudis thema speciális,
+panis vivus et vitális
+hódie propónitur.
+EN: ‘Tis a theme with praise that gloweth,
+For the bread that life bestoweth
+Goes this day before us out;
+
+LA: Quem in sacræ mensa cenæ
+turbæ fratrum duodénæ
+datum non ambígitur.
+EN: Which, His holy supper taking,
+To the brethren twelve His breaking
+None hath ever called in doubt.
+
+LA: Sit laus plena, sit sonóra,
+sit jucúnda, sit decóra
+mentis jubilátio.
+EN: Full, then, be our praise and sounding,
+Modest and with joy abounding
+Be our mind’s triumphant state;
+
+LA: Dies enim sollémnis agitur,
+in qua mensæ prima recólitur
+hujus institútio.
+EN: For the festal’s prosecution,
+When the first blest institution
+Of this feast we celebrate.
+
+LA: In hac mensa novi Regis,
+novum Pascha novæ legis
+Phase vetus términat.
+EN: In the new King’s new libation,
+In the new law’s new oblation,
+Ends the ancient Paschal rite;
+
+LA: Vetustátem nóvitas,
+umbram fugat véritas,
+noctem lux elíminat.
+EN: Ancient forms new substance chaseth,
+Typic shadows truth displaceth,
+Day dispels the gloom of night.
+
+LA: Quod in cœna Christus gessit,
+faciéndum hoc expréssit
+in sui memóriam.
+EN: What He did at supper seated,
+Christ enjoined to be repeated,
+When His love we celebrate:
+
+LA: Docti sacris institútis,
+panem, vinum in salútis
+consecrámus hóstiam.
+EN: Thus obeying His dictation,
+Blood and wine of our salvation,
+We the victim consecrate.
+
+LA: Dogma datur Christiánis,
+quod in carnem transit panis
+et vinum in sánguinem.
+EN: ‘Tis for Christian faith asserted,
+Bread is into flesh converted,
+Into blood the holy wine:
+
+LA: Quod non capis, quod non vides,
+animosa fírmat fides,
+præter rerum órdinem.
+EN: Sight and intellect transcending,
+Nature’s laws to marvel bending,
+‘Tis confirmed by faith divine.
+
+LA: Sub divérsis speciébus,
+signis tantum, et non rebus,
+latent res exímiæ.
+EN: Under either kind remaining,
+Form, not substance, still retaining,
+Wondrous things our spirit sees:
+
+LA: Caro cibus, sanguis potus:
+manet tamen Christus totus
+sub utráque spécie.
+EN: Flesh and blood thy palate staining,
+Yet still Christ entire remaining,
+Under either species.
+
+LA: A suménte non concísus,
+non confráctus, non divísus:
+ínteger accípitur.
+EN: All untorn for eating given,
+Undivided and unriven,
+Whole He’s taken and unrent;
+
+LA: Sumit unus, sumunt mille:
+quantum isti, tantum ille:
+nec sumptus consúmitur.
+EN: Be there one, or crowds surrounding,
+He is equally abounding,
+Nor, though eaten, ever spent.
+
+LA: Sumunt boni, sumunt mali
+sorte tamen inæquáli,
+vitæ vel intéritus.
+EN: Both to good and bad ‘tis broken,
+But on each a different token
+or of life, or death attends:
+
+LA: Mors est malis, vita bonis:
+vide, paris sumptiónis
+quam sit dispar éxitus.
+EN: Life to good, to bad damnation;
+Lo, of one same manducation
+How dissimilar the ends.
+
+LA: Fracto demum sacraménto,
+ne vacílles, sed meménto,
+tantum esse sub fragménto,
+quantum toto tégitur.
+EN: When the priest the victim breaketh,
+See thy faith in no wise shaketh,
+Know that every fragment taketh
+All that ‘neath the whole there lies:
+
+LA: Nulla rei fit scissúra:
+signi tantum fit fractúra:
+qua nec status nec statúra
+signáti minúitur.
+EN: This in Him no fracture maketh,
+‘Tis the figure only breaketh,
+Form, or state, no change there taketh
+Place in what it signifies.
+
+LA: Ecce panis Angelórum,
+factus cibus viatórum:
+vere panis filiórum,
+non mitténdus cánibus.
+EN: Bread, that angels eat in heaven,
+Now becomes the pilgrim’s leaven,
+Bread in truth to children given,
+That must ne’er to dogs be thrown.
+
+LA: In figúris præsignátur,
+cum Isaac immolátur:
+agnus paschæ deputátur:
+datur manna pátribus.
+EN: He, in ancient types disguised,
+Was the Isaac sacrificed,
+For the feast a lamb devised,
+Manna to the Fathers shown.
+
+LA: Bone pastor, panis vere,
+Jesu, nostri miserére:
+tu nos pasce, nos tuére:
+tu nos bona fac vidére
+in terra vivéntium.
+EN: Bread, whose shepherd-care doth tend us,
+Jesu Christ, Thy mercy send us,
+Do Thou feed us, Thou defend us,
+Lead us where true joys attend us,
+In the land where life is given:
+
+LA: Tu, qui cuncta scis et vales:
+qui nos pascis hic mortáles:
+tuos ibi commensáles,
+coherédes et sodáles
+fac sanctórum cívium.
+Amen. Allelúja.
+EN: Thou all ken and might possessing,
+Mercies aye to us largessing,
+Make us share Thy cup of blessing,
+Heritage and love’s caressing
+With the denizens of heaven.
+Amen. Alleluia.

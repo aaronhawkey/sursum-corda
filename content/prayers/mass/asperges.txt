@@ -1,0 +1,18 @@
+id: asperges
+title: Asperges Me
+title_la: Asperges me, Domine
+category: mass
+also: Thou shalt sprinkle me with hyssop; Sprinkling of holy water
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Aspérges me hyssópo, et mundábor: * lavábis me, et super nivem dealbábor.
+EN: Thou shalt sprinkle me with hyssop, and I shall be cleansed: * thou shalt wash me, and I shall be made whiter than snow.
+
+LA: Miserére mei, Deus, * secúndum magnam misericórdiam tuam.
+EN: Have mercy on me, O God, * according to thy great mercy.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

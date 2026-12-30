@@ -1,0 +1,71 @@
+id: psalm-37
+title: Psalm 37: Rebuke me not, O Lord
+title_la: Domine, ne in furore
+category: psalms
+tags: penitential
+also: Psalm 38 (Hebrew numbering); Penitential psalm; Lent
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Dómine, ne in furóre tuo árguas me, * neque in ira tua corrípias me.
+Quóniam sagíttæ tuæ infíxæ sunt mihi: * et confirmásti super me manum tuam.
+EN: Rebuke me not, O Lord, in thy indignation; * nor chastise me in thy wrath.
+For thy arrows are fastened in me: * and thy hand hath been strong upon me.
+
+LA: Non est sánitas in carne mea a fácie iræ tuæ: * non est pax óssibus meis a fácie peccatórum meórum.
+Quóniam iniquitátes meæ supergréssæ sunt caput meum: * et sicut onus grave gravátæ sunt super me.
+EN: There is no health in my flesh, because of thy wrath: * there is no peace for my bones, because of my sins.
+For my iniquities are gone over my head: * and as a heavy burden are become heavy upon me.
+
+LA: Putruérunt et corrúptæ sunt cicatríces meæ, * a fácie insipiéntiæ meæ.
+Miser factus sum, et curvátus sum usque in finem: * tota die contristátus ingrediébar.
+EN: My sores are putrified and corrupted, * because of my foolishness.
+I am become miserable, and am bowed down even to the end: * I walked sorrowful all the day long.
+
+LA: Quóniam lumbi mei impléti sunt illusiónibus: * et non est sánitas in carne mea.
+Afflíctus sum, et humiliátus sum nimis: * rugiébam a gémitu cordis mei.
+EN: For my loins are filled with illusions; * and there is no health in my flesh.
+I am afflicted and humbled exceedingly: * I roared with the groaning of my heart.
+
+LA: Dómine, ante te omne desidérium meum: * et gémitus meus a te non est abscónditus.
+Cor meum conturbátum est, derelíquit me virtus mea: * et lumen oculórum meórum, et ipsum non est mecum.
+EN: Lord, all my desire is before thee, * and my groaning is not hidden from thee.
+My heart is troubled, my strength hath left me, * and the light of my eyes itself is not with me.
+
+LA: Amíci mei, et próximi mei * advérsum me appropinquavérunt, et stetérunt.
+Et qui juxta me erant, de longe stetérunt: * et vim faciébant qui quærébant ánimam meam.
+EN: My friends and my neighbours * have drawn near, and stood against me.
+And they that were near me stood afar off: * and they that sought my soul used violence.
+
+LA: Et qui inquirébant mala mihi, locúti sunt vanitátes: * et dolos tota die meditabántur.
+Ego autem tamquam surdus non audiébam: * et sicut mutus non apériens os suum.
+EN: And they that sought evils to me spoke vain things, * and studied deceits all the day long.
+But I, as a deaf man, heard not: * and as a dumb man not opening his mouth.
+
+LA: Et factus sum sicut homo non áudiens: * et non habens in ore suo redargutiónes.
+Quóniam in te, Dómine, sperávi: * tu exáudies me, Dómine, Deus meus.
+EN: And I became as a man that heareth not: * and that hath no reproofs in his mouth.
+For in thee, O Lord, have I hoped: * thou wilt hear me, O Lord my God.
+
+LA: Quia dixi: Nequándo supergáudeant mihi inimíci mei: * et dum commovéntur pedes mei, super me magna locúti sunt.
+Quóniam ego in flagélla parátus sum: * et dolor meus in conspéctu meo semper.
+EN: For I said: Lest at any time my enemies rejoice over me: * and whilst my feet are moved, they speak great things against me.
+For I am ready for scourges: * and my sorrow is continually before me.
+
+LA: Quóniam iniquitátem meam annuntiábo: * et cogitábo pro peccáto meo.
+Inimíci autem mei vivunt, et confirmáti sunt super me: * et multiplicáti sunt qui odérunt me iníque.
+EN: For I will declare my iniquity: * and I will think for my sin.
+But my enemies live, and are stronger than I: * and they that hate me wrongfully are multiplied.
+
+LA: Qui retríbuunt mala pro bonis, detrahébant mihi: * quóniam sequébar bonitátem.
+Ne derelínquas me, Dómine, Deus meus: * ne discésseris a me.
+EN: They that render evil for good, have detracted me, * because I followed goodness.
+Forsake me not, O Lord my God: * do not thou depart from me.
+
+LA: Inténde in adjutórium meum, * Dómine, Deus, salútis meæ.
+EN: Attend unto my help, * O Lord, the God of my salvation.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

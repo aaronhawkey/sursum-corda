@@ -1,0 +1,27 @@
+id: judica-me
+title: Psalm 42: Judge me, O God
+title_la: Judica me, Deus
+category: mass
+also: I will go in to the altar of God; Introibo; Psalm 43
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Júdica me, Deus, et discérne causam meam de gente non sancta, * ab hómine iníquo, et dolóso érue me.
+Quia tu es, Deus, fortitúdo mea: * quare me repulísti? et quare tristis incédo, dum afflígit me inimícus?
+EN: Judge me, O God, and distinguish my cause from the nation that is not holy: * deliver me from the unjust and deceitful man.
+For thou art God my strength: * why hast thou cast me off? and why do I go sorrowful whilst the enemy afflicteth me?
+
+LA: Emítte lucem tuam et veritátem tuam: * ipsa me deduxérunt, et adduxérunt in montem sanctum tuum, et in tabernácula tua.
+Et introíbo ad altáre Dei: * ad Deum, qui lætíficat juventútem meam.
+EN: Send forth thy light and thy truth: * they have conducted me, and brought me unto thy holy hill, and into thy tabernacles.
+And I will go in to the altar of God: * to God who giveth joy to my youth.
+
+LA: Confitébor tibi in cíthara, Deus, Deus meus: * quare tristis es, ánima mea? et quare contúrbas me?
+Spera in Deo, quóniam adhuc confitébor illi: * salutáre vultus mei, et Deus meus.
+EN: To thee, O God my God, I will give praise upon the harp: * why art thou sad, O my soul? and why dost thou disquiet me?
+Hope in God, for I will still give praise to him: * the salvation of my countenance, and my God.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

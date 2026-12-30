@@ -1,0 +1,9 @@
+id: st-joseph-purity
+title: Guardian of Virgins (to St Joseph)
+title_la: Virginum custos
+category: saints
+also: Purity; Chastity
+source: B. Hammer OFM, General Catholic Devotions (Benziger, 1909); Project Gutenberg 33676
+licence: Public domain
+
+Guardian of virgins and father, holy Joseph, to whose faithful care Christ Jesus, very innocence, and Mary, Virgin of virgins, were committed; I pray and beg of thee by these dear pledges, Jesus and Mary, free me from all uncleanness, and make me with spotless mind, pure heart, and chaste body, ever most chastely to serve Jesus and Mary all the days of my life. Amen.

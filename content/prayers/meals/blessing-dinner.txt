@@ -1,0 +1,112 @@
+id: blessing-dinner
+title: Blessing at Dinner (long form)
+title_la: Benedictio mensae
+category: meals
+also: Oculi omnium; The eyes of all hope in thee; Lunch
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+# Before the meal
+
+LA: V. Oculi omnium, * in te sperant, Domine, et tu das escam illorum in tempore opportuno. Aperis tu manum tuam, et imples omne animal benedictione.
+EN: V. The eyes of all hope in thee, O Lord, * and thou givest them meat in due season. Thou openest thy hand, and fillest with blessing every living creature.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+LA: Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+EN: Lord have mercy upon us, Christ have mercy upon us, Lord have mercy upon us.
+
+LA: Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum cotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris: et ne nos indúcas in tentatiónem: sed líbera nos a malo. Amen.
+EN: Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done on earth as it is in heaven. Give us this day our daily bread. And forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation: But deliver us from evil. Amen.
+
+LA: Orémus.
+Benedic, Domine, nos, et hæc tua dona, quæ de tua largitate sumus sumpturi. Per Christum Dominum nostrum,
+R. Amen.
+EN: Let us pray.
+Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty. Through Christ our Lord.
+R. Amen.
+
+LA: (rubrica divino)$rubrica Jube
+V. Jube, domne, benedícere.
+Benedictio. Mensæ cœlestis participes faciat nos Rex æternæ gloriæ,
+R. Amen.
+EN: V. Grant, Lord, a blessing.
+Blessing. May the King of eternal glory make us partakers of the heavenly table.
+R. Amen.
+
+# After the meal
+
+LA: V. Confiteantur tibi, Domine, omnia opera tua.
+R. Et Sancti tui benedicant tibi.
+EN: V. Let all thy works, O Lord, praise thee.
+R. And let thy saints bless thee.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+LA: Agimus tibi gratias omnipotens Deus, pro universis beneficiis tuis : Qui vivis et regnas in sæcula sæculorum.
+R. Amen.
+EN: We give thee thanks, almighty God, for all thy benefits: who livest and reignest world without end.
+R. Amen.
+
+LA: Laudáte Dóminum, omnes gentes: * laudáte eum, omnes pópuli:
+Quóniam confirmáta est super nos misericórdia ejus: * et véritas Dómini manet in ætérnum.
+EN: O Praise the Lord, all ye nations: * praise him, all ye people.
+For his mercy is confirmed upon us: * and the truth of the Lord remaineth for ever.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+LA: Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+EN: Lord have mercy upon us, Christ have mercy upon us, Lord have mercy upon us.
+
+LA: Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum cotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris: et ne nos indúcas in tentatiónem: sed líbera nos a malo. Amen.
+EN: Our Father, who art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done on earth as it is in heaven. Give us this day our daily bread. And forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation: But deliver us from evil. Amen.
+
+LA: V. Dispérsit, dedit paupéribus.
+R. Justítia ejus manet in sæculum sæculi.
+V. Benedícam Dóminum in omni témpore.
+R. Semper laus ejus in ore meo.
+EN: V. He hath distributed, he hath given to the poor.
+R. His justice remaineth for ever and ever.
+V. I will bless the Lord at all times.
+R. His praise shall be always in my mouth.
+
+LA: V. In Dómino laudábitur ánima mea.
+R. Audiant mansuéti, et læténtur,
+V. Magnificáte Dóminum mecum.
+R. Et exaltémus nomen ejus in idípsum.
+EN: V. In the Lord shall my soul be praised.
+R. Let the meek hear and rejoice.
+V. O magnify the Lord with me.
+R. And let us extol his name together.
+
+LA: V. Sit nomen Dómini benedíctum.
+R. Ex hoc nunc et usque in sæculum.
+V. Retribúere dignáre, Dómine, ómnibus nobis bona faciéntibus propter nomen tuum vitam ætérnam,
+R. Amen.
+EN: V. Blessed be the name of the Lord.
+R. From henceforth now and for ever.
+V. Vouchsafe, O Lord, to reward with eternal life all those who do us good for thy name's sake.
+R. Amen.
+
+LA: V. Benedicámus Dómino.
+R. Deo grátias.
+V. Fidélium ánimæ per misericórdiam Dei requiéscant in pace.
+R. Amen.
+EN: V. Let us bless the Lord.
+R. Thanks be to God.
+V. May the souls of the faithful, through the mercy of God, rest in peace.
+R. Amen.
+
+LA: V. Deus det nobis suam pacem,
+R. Amen.
+EN: V. May God grant us his peace.
+R. Amen.

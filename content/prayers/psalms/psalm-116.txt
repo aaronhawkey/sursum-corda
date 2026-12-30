@@ -1,0 +1,17 @@
+id: psalm-116
+title: Psalm 116: O praise the Lord, all ye nations
+title_la: Laudate Dominum omnes gentes
+category: psalms
+also: Psalm 117 (Hebrew numbering); Benediction
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Laudáte Dóminum, omnes gentes: * laudáte eum, omnes pópuli:
+Quóniam confirmáta est super nos misericórdia ejus: * et véritas Dómini manet in ætérnum.
+EN: O Praise the Lord, all ye nations: * praise him, all ye people.
+For his mercy is confirmed upon us: * and the truth of the Lord remaineth for ever.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

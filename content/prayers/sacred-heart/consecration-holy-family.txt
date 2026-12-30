@@ -1,0 +1,8 @@
+id: consecration-holy-family
+title: Act of Consecration to the Holy Family
+category: sacred-heart
+also: Jesus Mary Joseph
+source: A. A. Lings, Our Monthly Devotions (Benziger, 1899); Project Gutenberg 50739
+licence: Public domain
+
+O Jesus, Mary, Joseph, I, N. N., in sight of the whole celestial court, choose you this day for my patrons and protectors. I offer, and solemnly consecrate to you in this association, my body and soul, all I have and all I am. I promise to live as a good Christian, that I may die the death of the predestined. What happiness for me to pass one day from the arms of Jesus, Mary, and Joseph on earth, to the arms of the Father, Son, and Holy Ghost in heaven, for all eternity. This is my hope. Amen.

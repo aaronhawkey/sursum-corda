@@ -1,0 +1,23 @@
+id: come-holy-ghost
+title: Come, Holy Ghost, Fill the Hearts
+title_la: Veni, Sancte Spiritus, reple tuorum corda; Deus, qui corda fidelium
+category: holy-ghost
+tags: basic
+also: Come Holy Spirit; Send forth thy Spirit; Before study; Before meetings; Decision
+source: A. A. Lings, Our Monthly Devotions (Benziger, 1899); Project Gutenberg 50739; Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: Public domain (book); MIT (Divinum Officium)
+
+LA: Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.
+EN: Come, Holy Ghost, fill the hearts of Thy faithful, and enkindle in them the fire of Thy love.
+
+LA: V. Emitte Spiritum tuum et creabuntur.
+R. Et renovabis faciem terræ.
+EN: V. Send forth Thy Spirit, and they shall be created.
+R. And Thou shalt renew the face of the earth.
+
+> Let us pray.
+
+LA: Deus, qui corda fidélium Sancti Spíritus illustratióne docuísti: da nobis in eódem Spíritu recta sápere; et de ejus semper consolatióne gaudére.
+Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: O God, Who didst instruct the hearts of the faithful by the light of Thy Holy Spirit, grant us in the same Holy Spirit to relish what is right, and ever to rejoice in His consolation, through Christ Our Lord. Amen.

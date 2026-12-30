@@ -1,0 +1,12 @@
+id: day-of-burial
+title: Prayer on the Day of Death or Burial
+category: dead
+also: Funeral
+source: W. Gahan OSA, The Complete Manual of Catholic Piety (Dublin, James Duffy, 1844); Project Gutenberg 62988
+licence: Public domain
+
+O Lord, we commend unto thy infinite clemency, the souls of thy servants lately deceased: pardon them, we beseech thee, in the multitude of thy mercies, the sins which they have committed through human frailty, and grant them eternal life in thy kingdom of bliss. Amen.
+
+## Another Prayer
+
+O God, whose property it is always to have mercy, and to spare, we humbly present our prayers to thee in behalf of the soul of thy servant _N_. which thou hast called out of this world, beseeching thee not to deliver into the hands of the enemy, nor forget it for ever; but command it to be received by the holy angels, and to be carried into paradise; that as it believed and hoped in thee, it may be delivered from the pains of hell, and inherit life everlasting; through Christ our Lord. Amen.

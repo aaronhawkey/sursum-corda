@@ -1,0 +1,32 @@
+id: psalm-112
+title: Psalm 112: Praise the Lord, ye children
+title_la: Laudate, pueri
+category: psalms
+also: Psalm 113 (Hebrew numbering); Vespers
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Laudáte, púeri, Dóminum: * laudáte nomen Dómini.
+(fit reverentia) Sit nomen Dómini benedíctum, * ex hoc nunc, et usque in sǽculum.
+EN: Praise the Lord, ye children: * praise ye the name of the Lord.
+(bow head) Blessed be the name of the Lord, * from henceforth now and for ever.
+
+LA: A solis ortu usque ad occásum, * laudábile nomen Dómini.
+Excélsus super omnes gentes Dóminus, * et super cælos glória ejus.
+EN: From the rising of the sun unto the going down of the same, * the name of the Lord is worthy of praise.
+The Lord is high above all nations; * and his glory above the heavens.
+
+LA: Quis sicut Dóminus, Deus noster, qui in altis hábitat, * et humília réspicit in cælo et in terra?
+Súscitans a terra ínopem, * et de stércore érigens páuperem:
+EN: Who is as the Lord our God, who dwelleth on high: * and looketh down on the low things in heaven and in earth?
+Raising up the needy from the earth, * and lifting up the poor out of the dunghill:
+
+LA: Ut cóllocet eum cum princípibus, * cum princípibus pópuli sui.
+Qui habitáre facit stérilem in domo, * matrem filiórum lætántem.
+EN: That he may place him with princes, * with the princes of his people.
+Who maketh a barren woman to dwell in a house, * the joyful mother of children.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

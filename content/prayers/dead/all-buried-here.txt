@@ -1,0 +1,8 @@
+id: all-buried-here
+title: For All Buried in a Churchyard
+category: dead
+also: Cemetery visit
+source: W. Gahan OSA, The Complete Manual of Catholic Piety (Dublin, James Duffy, 1844); Project Gutenberg 62988
+licence: Public domain
+
+O God, by whose mercy the souls of all the faithful find rest, grant to all thy servants, here or elsewhere, that have slept in Christ, the full remission of all their sins; that being acquitted as well from the guilt as the temporal punishment due to them, they may be speedily admitted into thy heavenly kingdom, and there rejoice with thee for all eternity: through, &c.

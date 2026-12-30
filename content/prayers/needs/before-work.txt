@@ -1,0 +1,13 @@
+id: before-work
+title: Before Work or Study
+title_la: Actiones nostras
+category: needs
+also: Direct we beseech Thee O Lord our actions; Before study; Before any work
+source: B. Hammer OFM, General Catholic Devotions (Benziger, 1909); Project Gutenberg 33676; Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: Public domain (book); MIT (Divinum Officium)
+
+LA: Actiónes nostras, quǽsumus, Dómine, aspirándo prævéni et adjuvándo proséquere: ut cuncta nostra orátio et operátio a te semper incípiat, et per te cœpta finiátur.
+EN: Direct, we beseech Thee, O Lord, our actions by Thy holy inspirations, and carry them on by Thy gracious assistance; that every prayer and work of ours may always begin from Thee, and by Thee be happily ended.
+
+LA: Per Christum Dóminum nostrum.
+EN: Through Christ our Lord.

@@ -1,0 +1,33 @@
+id: psalm-129
+title: Psalm 129: Out of the depths
+title_la: De profundis
+category: psalms
+tags: penitential
+also: Psalm 130 (Hebrew numbering); Penitential psalm; Lent
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: De profúndis clamávi ad te, Dómine: * Dómine, exáudi vocem meam:
+Fiant aures tuæ intendéntes, * in vocem deprecatiónis meæ.
+EN: Out of the depths I have cried to thee, O Lord: * Lord, hear my voice.
+Let thy ears be attentive * to the voice of my supplication.
+
+LA: Si iniquitátes observáveris, Dómine: * Dómine, quis sustinébit?
+Quia apud te propitiátio est: * et propter legem tuam sustínui te, Dómine.
+EN: If thou, O Lord, wilt mark iniquities: * Lord, who shall stand it.
+For with thee there is merciful forgiveness: * and by reason of thy law, I have waited for thee, O Lord.
+
+LA: Sustínuit ánima mea in verbo ejus: * sperávit ánima mea in Dómino.
+A custódia matutína usque ad noctem: * speret Israël in Dómino.
+EN: My soul hath relied on his word: * my soul hath hoped in the Lord.
+From the morning watch even until night, * let Israel hope in the Lord.
+
+LA: Quia apud Dóminum misericórdia: * et copiósa apud eum redémptio.
+Et ipse rédimet Israël, * ex ómnibus iniquitátibus ejus.
+EN: Because with the Lord there is mercy: * and with him plentiful redemption.
+And he shall redeem Israel * from all his iniquities.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

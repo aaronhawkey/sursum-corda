@@ -1,0 +1,18 @@
+id: divine-praises
+title: The Divine Praises
+category: daily
+also: Blessed be God; Benediction
+source: N. Montani, The St. Gregory Hymnal and Catholic Choir Book (1920); Project Gutenberg 23673
+licence: Public domain
+
+Blessed be God!
+Blessed be His Holy Name!
+Blessed be Jesus Christ, true God and true Man!
+Blessed be the Name of Jesus;
+Blessed be His most Sacred Heart;
+Blessed be Jesus in the most Holy Sacrament of the Altar!
+Blessed be the great Mother of God, Mary most holy!
+Blessed be her Holy and Immaculate Conception;
+Blessed be the Name of Mary, Virgin and Mother.
+Blessed be Saint Joseph her most chaste spouse.
+Blessed be God in His angels and in His Saints

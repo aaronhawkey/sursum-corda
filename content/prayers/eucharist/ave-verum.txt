@@ -1,0 +1,16 @@
+id: ave-verum
+title: Ave Verum Corpus
+title_la: Ave verum Corpus
+category: eucharist
+tags: hymn
+also: Hail true Body
+source: N. Montani, The St. Gregory Hymnal and Catholic Choir Book (1920); Project Gutenberg 23673
+licence: Public domain
+note: Latin only: no English found in the source books.
+
+Ave verum Corpus natum de Maria Virgine:
+Vere passum, immolatum in cruce pro homine:
+Cujus latus perforatum fluxit aqua et sanguine.
+Esto nobis praegustatum mortis in examine.
+O Jesu dulcis! O Jesu Pie!
+O Jesu fili Mariae, fili Mariae!

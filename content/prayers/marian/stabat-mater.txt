@@ -1,0 +1,154 @@
+id: stabat-mater
+title: Stabat Mater
+title_la: Stabat Mater dolorosa
+category: marian
+tags: hymn
+also: At the cross her station keeping; Seven Sorrows; Sequence
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Stabat Mater dolorósa
+Juxta crucem lacrimósa,
+Dum pendébat Fílius.
+EN: At the cross her station keeping,
+Stood the mournful Mother weeping,
+Close to Jesus to the last:
+
+LA: Cujus ánimam geméntem,
+Contristátam et doléntem,
+Pertransívit gládius.
+EN: Through her heart, his sorrow sharing,
+All his bitter anguish bearing,
+Now at length the sword had passed.
+
+LA: O quam tristis et afflícta
+Fuit illa benedícta
+Mater Unigéniti!
+EN: Oh, how sad and sore distressed
+Was that Mother highly blest
+Of the sole-begotten One!
+
+LA: Quæ mœrébat, et dolébat,
+Pia Mater dum vidébat
+Nati pœnas ínclyti.
+EN: Christ above in torment hangs;
+She beneath beholds the pangs
+Of her dying glorious Son.
+
+LA: Quis est homo qui non fleret,
+Matrem Christi si vidéret
+In tanto supplício?
+EN: Is there one who would not weep,
+Whelmed in miseries so deep
+Christ's dear Mother to behold?
+
+LA: Quis non posset contristári,
+Christi Matrem contemplári
+Doléntem cum Fílio?
+EN: Can the human heart refrain
+From partaking in her pain,
+In that Mother's pain untold?
+
+LA: Pro peccátis suæ gentis
+Vidit Jesum in torméntis,
+Et flagéllis súbditum.
+EN: Bruised, derided, cursed, defiled,
+She beheld her tender Child
+All with bloody scourges rent;
+
+LA: Vidit suum dulcem natum,
+Moriéndo desolátum,
+Dum emísit spíritum.
+EN: For the sins of his own nation,
+Saw him hang in desolation,
+Till his Spirit forth he sent.
+
+LA: Eja, Mater, fons amóris,
+Me sentíre vim dolóris
+Fac, ut tecum lúgeam:
+EN: O thou Mother! fount of love!
+Touch my spirit from above,
+Make my heart with thine accord:
+
+LA: Fac ut árdeat cor meum
+In amándo Christum Deum,
+Ut sibi compláceam.
+Amen.
+EN: Make me feel as thou hast felt;
+Make my soul to glow and melt
+With the love of Christ my Lord.
+Amen.
+
+LA: Sancta Mater, istud agas,
+Crucifíxi fige plagas
+Cordi meo válide:
+EN: Holy Mother! pierce me through;
+In my heart each wound renew
+Of my Saviour crucified:
+
+LA: Tui nati vulneráti,
+Tam dignáti pro me pati,
+Pœnas mecum dívide.
+EN: Let me share with thee his pain,
+Who for all my sins was slain,
+Who for me in torments died.
+
+LA: Fac me tecum pie flere,
+Crucifíxo condolére,
+Donec ego víxero:
+EN: Let me mingle tears with thee,
+Mourning him who mourned for me,
+All the days that I may live:
+
+LA: Juxta crucem tecum stare,
+Et me tibi sociáre
+In planctu desídero.
+Amen.
+EN: By the cross with thee to stay;
+There with thee to weep and pray;
+Is all I ask of thee to give.
+Amen.
+
+LA: Virgo vírginum præclára,
+Mihi jam non sis amára,
+Fac me tecum plángere.
+EN: Virgin of all virgins blest!
+Listen to my fond request:
+Let me share thy grief divine;
+
+LA: Fac ut portem Christi mortem,
+Passiónis fac consórtem,
+Et plagas recólere.
+EN: Let me, to my latest breath,
+In my body bear the death
+Of that dying Son of thine.
+
+LA: Fac me plagis vulnerári,
+Fac me cruce inebriári,
+Et cruóre Fílii.
+EN: Wounded with his every wound,
+Steep my soul till it hath swooned
+In his very blood away;
+
+LA: Flammis ne urar succénsus,
+Per te Virgo sim defénsus
+In die judícii.
+EN: Be to me, O Virgin, nigh,
+Lest in flames I burn and die,
+In that awful judgement day.
+
+LA: Christe, cum sit hinc exíre,
+Da per Matrem me veníre
+Ad palmam victóriæ.
+EN: Christ, when thou shalt call me hence,
+Be thy Mother my defence,
+Be thy cross my victory;
+
+LA: Quando corpus moriétur,
+Fac ut ánimæ donétur
+Paradísi glória.
+Amen.
+EN: While my body here decays,
+May my soul thy goodness praise,
+Safe in Paradise with thee.
+Amen.

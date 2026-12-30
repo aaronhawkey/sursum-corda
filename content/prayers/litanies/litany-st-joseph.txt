@@ -1,0 +1,47 @@
+id: litany-st-joseph
+title: Litany of St Joseph (older form)
+category: litanies
+tags: litany
+also: Private devotion
+source: A. A. Lings, Our Monthly Devotions (Benziger, 1899); Project Gutenberg 50739
+licence: Public domain
+note: A private litany from a book of 1899, before the litany approved in 1909.
+
+> For Private Devotion Only.
+
+Lord, have mercy on us.
+_Christ have mercy on us._
+Lord, have mercy on us.
+Jesus hear us.
+_Jesus, graciously hear us._
+God the Father of heaven, _Have mercy on us_.
+God the Son, Redeemer of the world, _Have mercy on us_.
+God the Holy Ghost, _Have mercy on us_.
+Holy Trinity, one God, _Have mercy on us_.
+Holy Mary, spouse of St. Joseph, _Pray for us._
+St. Joseph, confirmed in grace, _Pray for us._
+St. Joseph, guardian of the Word Incarnate, _Pray for us._
+St. Joseph, favorite of the King of heaven, _Pray for us._
+St. Joseph, ruler of the family of Jesus, _Pray for us._
+St. Joseph, spouse of the ever-blessed Virgin, _Pray for us._
+St. Joseph, nursing-father to the Son of God, _Pray for us._
+St. Joseph, example of humility and obedience, _Pray for us._
+St. Joseph, mirror of silence and resignation, _Pray for us._
+St. Joseph, patron of innocence and youth, _Pray for us._
+St. Joseph, exiled with Christ in Egypt, _Pray for us._
+St. Joseph, intercessor for the afflicted, _Pray for us._
+St. Joseph, advocate for the humble, _Pray for us._
+St. Joseph, model of every virtue, _Pray for us._
+St. Joseph, honored among men, _Pray for us._
+St. Joseph, union of all Christian perfection, _Pray for us._
+St. Joseph, patron of the dying, _Pray for us._
+Lamb of God, Who takest away the sins of the world, _Spare us, O Lord_!
+Lamb of God, Who takest away the sins of the world, _Graciously hear us, O Lord_!
+Lamb of God, Who takest away the sins of the world, _Have mercy on us, O Lord_!
+
+V. Pray for us, O holy St. Joseph.
+R. That we may be made worthy of the promises of Christ.
+
+> Let us pray.
+
+Grant, O Lord, we beseech Thee, by the merits of the spouse of Thy most holy Mother, that what our unworthiness cannot obtain may be given us by his intercession with Thee, Who livest and reignest with God the Father in the unity of the Holy Ghost, world without end. Amen.

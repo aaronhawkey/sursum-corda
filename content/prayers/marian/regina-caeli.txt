@@ -1,0 +1,26 @@
+id: regina-caeli
+title: Queen of Heaven, Rejoice
+title_la: Regina caeli
+category: marian
+also: Regina Coeli; O Queen of heaven rejoice; Eastertide Angelus; Marian antiphon
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Regína cæli, lætáre, allelúja;
+Quia quem meruísti portáre, allelúja,
+Resurréxit, sicut dixit, allelúja:
+Ora pro nobis Deum, allelúja.
+EN: O Queen of heaven rejoice! alleluia:
+For He whom thou didst merit to bear, alleluia,
+Hath arisen as he said, alleluia.
+Pray for us to God, alleluia.
+
+LA: V. Gaude et lætáre, Virgo María, allelúja.
+R. Quia surréxit Dóminus vere, allelúja.
+EN: V. Rejoice and be glad, O Virgin Mary, alleluia.
+R. Because the Lord is truly risen, alleluia.
+
+LA: Orémus.
+Deus, qui per resurrectiónem Fílii tui, Dómini nostri Jesu Christi, mundum lætificáre dignátus es: præsta, quǽsumus; ut, per ejus Genetrícem Vírginem Maríam, perpétuæ capiámus gáudia vitæ. Per eúmdem Christum Dóminum nostrum. Amen.
+EN: Let us pray.
+O God, who gave joy to the world through the resurrection of thy Son, our Lord Jesus Christ; grant, we beseech thee, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen.

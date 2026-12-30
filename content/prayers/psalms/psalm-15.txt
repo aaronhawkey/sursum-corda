@@ -1,0 +1,40 @@
+id: psalm-15
+title: Psalm 15: Preserve me, O Lord
+title_la: Conserva me, Domine
+category: psalms
+also: Psalm 16 (Hebrew numbering)
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Consérva me, Dómine, quóniam sperávi in te. Dixi Dómino: Deus meus es tu, * quóniam bonórum meórum non eges.
+Sanctis, qui sunt in terra ejus, * mirificávit omnes voluntátes meas in eis.
+EN: Preserve me, O Lord, for I have put my trust in thee. I have said to the Lord, thou art my God, * for thou hast no need of my goods.
+To the saints, who are in his land, * he hath made wonderful all my desires in them.
+
+LA: Multiplicátæ sunt infirmitátes eórum: * póstea acceleravérunt.
+Non congregábo conventícula eórum de sanguínibus, * nec memor ero nóminum eórum per lábia mea.
+EN: Their infirmities were multiplied: * afterwards they made haste.
+I will not gather together their meetings for blood offerings: * nor will I be mindful of their names by my lips.
+
+LA: Dóminus pars hereditátis meæ, et cálicis mei: * tu es, qui restítues hereditátem meam mihi.
+Funes cecidérunt mihi in præcláris: * étenim heréditas mea præclára est mihi.
+EN: The Lord is the portion of my inheritance and of my cup: * it is thou that wilt restore my inheritance to me.
+The lines are fallen unto me in goodly places: * for my inheritance is goodly to me.
+
+LA: Benedícam Dóminum, qui tríbuit mihi intelléctum: * ínsuper et usque ad noctem increpuérunt me renes mei.
+Providébam Dóminum in conspéctu meo semper: * quóniam a dextris est mihi, ne commóvear.
+EN: I will bless the Lord, who hath given me understanding: * moreover my reins also have corrected me even till night.
+I set the Lord always in my sight: * for he is at my right hand, that I be not moved.
+
+LA: Propter hoc lætátum est cor meum, et exsultávit lingua mea: * ínsuper et caro mea requiéscet in spe.
+Quóniam non derelínques ánimam meam in inférno: * nec dabis sanctum tuum vidére corruptiónem.
+EN: Therefore my heart hath been glad, and my tongue hath rejoiced: * moreover my flesh also shall rest in hope.
+Because thou wilt not leave my soul in hell; * nor wilt thou give thy holy one to see corruption.
+
+LA: Notas mihi fecísti vias vitæ, adimplébis me lætítia cum vultu tuo: * delectatiónes in déxtera tua usque in finem.
+EN: Thou hast made known to me the ways of life, thou shalt fill me with joy with thy countenance: * at thy right hand are delights even to the end.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

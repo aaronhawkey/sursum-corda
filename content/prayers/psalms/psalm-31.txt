@@ -1,0 +1,48 @@
+id: psalm-31
+title: Psalm 31: Blessed are they whose iniquities
+title_la: Beati quorum
+category: psalms
+tags: penitential
+also: Psalm 32 (Hebrew numbering); Penitential psalm; Lent
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Beáti quorum remíssæ sunt iniquitátes: * et quorum tecta sunt peccáta.
+Beátus vir, cui non imputávit Dóminus peccátum, * nec est in spíritu ejus dolus.
+EN: Blessed are those whose iniquities are forgiven * and whose sins are covered.
+Blessed is the man to whom the Lord hath not imputed sin, * and in whose spirit there is no guile.
+
+LA: Quóniam tácui, inveteravérunt ossa mea, * dum clamárem tota die.
+Quóniam die ac nocte graváta est super me manus tua: * convérsus sum in ærúmna mea, dum confígitur spina.
+EN: Because I was silent my bones grew old; * whilst I cried out all the day long.
+For day and night thy hand was heavy upon me: * I am turned in my anguish, whilst the thorn is fastened.
+
+LA: Delíctum meum cógnitum tibi feci: * et injustítiam meam non abscóndi.
+Dixi: Confitébor advérsum me injustítiam meam Dómino: * et tu remisísti impietátem peccáti mei.
+EN: I have acknowledged my sin to thee, * and my injustice I have not concealed.
+I said I will confess against myself my injustice to the Lord: * and thou hast forgiven the wickedness of my sin.
+
+LA: Pro hac orábit ad te omnis sanctus, * in témpore opportúno.
+Verúmtamen in dilúvio aquárum multárum, * ad eum non approximábunt.
+EN: For this shall every one that is holy pray to thee * in a seasonable time.
+And yet in a flood of many waters, * they shall not come nigh unto him.
+
+LA: Tu es refúgium meum a tribulatióne, quæ circúmdedit me: * exsultátio mea, érue me a circumdántibus me.
+Intelléctum tibi dabo, et ínstruam te in via hac, qua gradiéris: * firmábo super te óculos meos.
+EN: Thou art my refuge from the trouble which hath encompassed me: * my joy, deliver me from them that surround me.
+I will give thee understanding, and I will instruct thee in this way, in which thou shalt go: * I will fix my eyes upon thee.
+
+LA: Nolíte fíeri sicut equus et mulus, * quibus non est intelléctus.
+In camo et freno maxíllas eórum constrínge, * qui non appróximant ad te.
+EN: Do not become like the horse and the mule, * who have no understanding.
+With bit and bridle bind fast their jaws, * who come not near unto thee.
+
+LA: Multa flagélla peccatóris, * sperántem autem in Dómino misericórdia circúmdabit.
+Lætámini in Dómino et exsultáte, justi, * et gloriámini, omnes recti corde.
+EN: Many are the scourges of the sinner, * but mercy shall encompass him that hopeth in the Lord.
+Be glad in the Lord, and rejoice, ye just, * and glory, all ye right of heart.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

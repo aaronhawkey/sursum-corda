@@ -1,0 +1,10 @@
+id: sub-tuum
+title: We Fly to Thy Patronage
+title_la: Sub tuum praesidium
+category: marian
+also: We fly to thy protection; Beneath thy protection
+source: W. Gahan OSA, The Complete Manual of Catholic Piety (Dublin, James Duffy, 1844); Project Gutenberg 62988; Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: Public domain (book); MIT (Divinum Officium)
+
+LA: Sub tuum præsídium confúgimus, sancta Dei Génetrix: nostras deprecatiónes ne despícias in necessitátibus, sed a perículis cunctis líbera nos semper, Virgo gloriósa et benedícta.
+EN: We fly to thy patronage, O holy Mother of God! despise not our prayers in our necessities, but deliver us from all dangers, O thou ever glorious and blessed Virgin.

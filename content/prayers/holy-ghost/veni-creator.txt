@@ -1,0 +1,73 @@
+id: veni-creator
+title: Come, Creator Spirit
+title_la: Veni Creator Spiritus
+category: holy-ghost
+tags: hymn
+also: Come Holy Ghost Creator blest; Pentecost hymn; Before work or study
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Veni Creátor Spíritus,
+Mentes tuórum vísita,
+Imple supérna grátia,
+Quæ tu creásti péctora.
+EN: Creator Spirit, all Divine,
+Come, visit every soul of Thine,
+And fill with Thy celestial flame
+The hearts which Thou Thyself didst frame.
+
+LA: Qui díceris Paráclitus,
+Altíssimi donum Dei,
+Fons vivus, ignis, cáritas,
+Et spiritális únctio.
+EN: O gift of God, Thine is the sweet
+Consoling name of Paraclete
+And spring of life and fire and love
+And unction flowing from above.
+
+LA: Tu septifórmis múnere,
+Dígitus patérnæ déxteræ,
+Tu rite promíssum Patris,
+Sermóne ditans gúttura.
+EN: The mystic sevenfold gifts are Thine,
+Finger of God's right hand divine;
+The Father's promise sent to teach
+The tongue a rich and heavenly speech.
+
+LA: Accénde lumen sénsibus:
+Infúnde amórem córdibus:
+Infírma nostri córporis
+Virtúte firmans pérpeti.
+EN: Kindle with fire brought from above
+Each sense, and fill our hearts with love;
+And grant our flesh, so weak and frail,
+The strength of Thine which cannot fail.
+
+LA: Hostem repéllas lóngius,
+Pacémque dones prótinus:
+Ductóre sic te prǽvio
+Vitémus omne nóxium.
+EN: Drive far away our deadly foe,
+And grant us Thy true peace to know;
+So we, led by Thy guidance still,
+May safely pass through every ill.
+
+LA: Per te sciámus da Patrem,
+Noscámus atque Fílium,
+Teque utriúsque Spíritum
+Credámus omni témpore.
+EN: To us, through Thee, the grace be shown
+To know the Father and the Son;
+And Spirit of Them both, may we
+Forever rest our faith in Thee.
+
+LA: Deo Patri sit glória,
+Et Fílio, qui a mórtuis
+Surréxit, ac Paráclito,
+In sæculórum sǽcula.
+Amen.
+EN: To Sire and Son be praises meet,
+And to the Holy Paraclete;
+And may Christ send us from above
+That Holy Spirit's gift of love.
+Amen

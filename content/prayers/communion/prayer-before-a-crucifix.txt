@@ -1,0 +1,9 @@
+id: prayer-before-a-crucifix
+title: Prayer Before a Crucifix
+title_la: En ego, O bone et dulcissime Jesu
+category: communion
+also: Look down upon me good and gentle Jesus; Behold O kind and most sweet Jesus; After Communion
+source: B. Hammer OFM, General Catholic Devotions (Benziger, 1909); Project Gutenberg 33676
+licence: Public domain
+
+Look down upon me, good and gentle Jesus, while before Thy face I humbly kneel, and with burning soul pray and beseech Thee to fix deep in my heart lively sentiments of faith, hope, and charity, true contrition for my sins, and a firm purpose of amendment; while I contemplate with great love and tender pity Thy five wounds, pondering over them within me, and calling to mind the words which David Thy prophet said of Thee, my Jesus: "They pierced my hands and my feet; they numbered all my bones" (_Ps._ xxi. 17, 18).

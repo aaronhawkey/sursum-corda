@@ -1,0 +1,143 @@
+id: dies-irae
+title: Dies Irae
+title_la: Dies irae, dies illa
+category: dead
+tags: hymn
+also: Day of wrath; Requiem sequence
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Dies iræ, dies illa
+Solvet sæclum in favílla:
+Teste David cum Sibýlla.
+EN: Dreaded day, that day of ire,
+When the world shall melt in fire,
+Told by Sibyl and David’s lyre.
+
+LA: Quantus tremor est futúrus,
+Quando judex est ventúrus,
+Cuncta stricte discussúrus!
+EN: Fright men’s hearts shall rudely shift,
+As the Judge through gleaming rift
+Comes each soul to closely sift.
+
+LA: Tuba mirum spargens sonum
+Per sepúlcra regiónum,
+Coget omnes ante thronum.
+EN: Then, the trumpet’s shrill refrain,
+Piercing tombs by hill and plain,
+Souls to judgment shall arraign.
+
+LA: Mors stupébit et natúra,
+Cum resúrget creatúra,
+Judicánti responsúra.
+EN: Death and nature stand aghast,
+As the bodies rising fast,
+Hie to hear the sentence passed.
+
+LA: Liber scriptus proferétur,
+In quo totum continétur,
+Unde mundus judicétur.
+EN: Then, before Him shall be placed,
+That whereon the verdict’s based,
+Book wherein each deed is traced.
+
+LA: Judex ergo cum sedébit,
+Quidquid latet, apparébit:
+Nil inúltum remanébit.
+EN: When the Judge His seat shall gain,
+All that’s hidden shall be plain,
+Nothing shall unjudged remain.
+
+LA: Quid sum miser tunc dictúrus?
+Quem patrónum rogatúrus,
+Cum vix justus sit secúrus?
+EN: Wretched man, what can I plead?
+Whom to ask to intercede,
+When the just much mercy need?
+
+LA: Rex treméndæ majestátis,
+Qui salvándos salvas gratis,
+Salva me, fons pietátis.
+EN: You, O awe-inspiring Lord,
+Saving e’en when unimplored,
+Save me, mercy’s fount adored.
+
+LA: Recordáre, Jesu pie,
+Quod sum causa tuæ viæ:
+Ne me perdas illa die.
+EN: O sweet Jesus, mindful be,
+That You came on earth for me:
+Cast me not from You this day.
+
+LA: Quærens me, sedísti lassus:
+Redemísti Crucem passus:
+Tantus labor non sit cassus.
+EN: Seeking me Your strength was spent
+Ransoming Your limbs were rent:
+Is this toil to no intent?
+
+LA: Juste judex ultiónis,
+Donum fac remissiónis
+Ante diem ratiónis.
+EN: You, awarding pains condign,
+Mercy’s ear to me incline,
+Ere the reckoning You assign.
+
+LA: Ingemísco, tamquam reus:
+Culpa rubet vultus meus:
+Supplicánti parce, Deus.
+EN: I, felon-like, my lot bewail,
+Suffused cheeks my shame unveil:
+God! O let my prayer prevail.
+
+LA: Qui Maríam absolvísti,
+Et latrónem exaudísti,
+Mihi quoque spem dedísti.
+EN: Mary’s soul You fashioned white,
+And did to heaven the thief invite;
+Hope in me these now excite.
+
+LA: Preces meæ non sunt dignæ:
+Sed tu bonus fac benígne,
+Ne perénni cremer igne.
+EN: Prayers of mine in vain ascend:
+You are good and will forefend,
+In quenchless fire my life to end.
+
+LA: Inter oves locum præsta,
+Et ab hœdis me sequéstra,
+Státuens in parte dextra.
+EN: When the cursed by shame oppressed,
+Enter flames at Your behest,
+Call me then to join the blessed.
+
+LA: Confutátis maledíctis,
+Flammis ácribus addíctis:
+Voca me cum benedíctis.
+EN: Place amid Your sheep accord,
+Keep me from the tainted horde,
+Set me in Your sight, O Lord.
+
+LA: Oro supplex et acclínis,
+Cor contrítum quasi cinis:
+Gere curam mei finis.
+EN: Prostrate, suppliant, now no more
+Unrepenting, as of yore,
+Save me dying, I implore.
+
+LA: Lacrimósa dies illa,
+Qua resúrget ex favílla
+Judicándus homo reus.
+EN: Mournful day that day of sighs,
+When from dust shall man arise,
+Stained with guilt his doom to know,
+
+LA: Huic ergo parce, Deus:
+Pie Jesu Dómine,
+Dona eis réquiem.
+Amen.
+EN: Mercy, Lord, on him bestow.
+Jesus, kind! Your souls release,
+Lead them thence to realms of peace.
+Amen.

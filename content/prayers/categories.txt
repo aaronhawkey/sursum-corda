@@ -1,0 +1,18 @@
+daily: Daily prayers
+rosary: The Rosary and chaplets
+mass: Before and after Mass
+communion: Holy Communion
+confession: Confession
+marian: Our Lady
+holy-ghost: The Holy Ghost
+sacred-heart: Sacred Heart and Passion
+eucharist: Blessed Sacrament
+saints: Saints and angels
+dead: For the dead
+needs: Family, work, sickness, travel
+psalms: Psalms and canticles
+litanies: Litanies
+novenas: Novenas
+stations: Stations of the Cross
+meals: Meals
+hymns: Hymns

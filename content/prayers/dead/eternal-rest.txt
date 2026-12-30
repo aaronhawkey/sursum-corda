@@ -1,0 +1,18 @@
+id: eternal-rest
+title: Eternal Rest
+title_la: Requiem aeternam
+category: dead
+tags: basic
+also: Eternal rest grant unto them O Lord; Let perpetual light shine upon them
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: V. Réquiem ætérnam dona eis, Dómine.
+R. Et lux perpétua lúceat eis.
+EN: V. Eternal rest grant unto them, O Lord.
+R. And let perpetual light shine upon them.
+
+LA: V. Requiéscant in pace.
+R. Amen.
+EN: V. May they rest in peace.
+R. Amen.

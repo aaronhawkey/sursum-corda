@@ -1,0 +1,15 @@
+id: st-anthony
+title: St Anthony of Padua (Collect)
+title_la: Ecclesiam tuam, Deus
+category: saints
+also: Lost things
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Ecclésiam tuam, Deus, beáti Antónii Confessóris tui atque Doctóris solémnitas votíva lætíficet: ut spirituálibus semper muniátur auxíliis et gáudiis pérfrui mereátur ætérnis.
+EN: O God, make thy Church to be glad at the solemn memorial of thy blessed Confessor and Doctor Anthony, causing her ever to be strong through thy ghostly succour, and fitting her to relish blessedness at thy right hand for evermore.
+
+LA: Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.
+R. Amen.

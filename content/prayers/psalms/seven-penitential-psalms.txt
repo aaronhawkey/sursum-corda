@@ -1,0 +1,359 @@
+id: seven-penitential-psalms
+title: The Seven Penitential Psalms
+title_la: Septem psalmi paenitentiales
+category: psalms
+tags: penitential
+also: Miserere; Lent; Penance; Confession
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Ant. Ne reminiscáris, * Dómine, delícta nostra, vel paréntum nostrórum: neque vindíctam sumas de peccátis nostris.
+EN: Ant. Remember not, * O Lord, our offences, nor those of our parents: and take not revenge of our sins.
+
+# Psalm 6
+
+LA: Dómine, ne in furóre tuo árguas me, * neque in ira tua corrípias me.
+Miserére mei, Dómine, quóniam infírmus sum: * sana me, Dómine, quóniam conturbáta sunt ossa mea.
+EN: Lord, rebuke me not in thy indignation, * nor chastise me in thy wrath.
+Have mercy on me, O Lord, for I am weak: * heal me, O Lord, for my bones are troubled.
+
+LA: Et ánima mea turbáta est valde: * sed tu, Dómine, úsquequo?
+Convértere, Dómine, et éripe ánimam meam: * salvum me fac propter misericórdiam tuam.
+EN: And my soul is troubled exceedingly: * but thou, O Lord, how long?
+Turn to me, O Lord, and deliver my soul: * O save me for thy mercy’s sake.
+
+LA: Quóniam non est in morte qui memor sit tui: * in inférno autem quis confitébitur tibi?
+Laborávi in gémitu meo, lavábo per síngulas noctes lectum meum: * lácrimis meis stratum meum rigábo.
+EN: For there is no one in death, that is mindful of thee: * and who shall confess to thee in hell?
+I have laboured in my groanings, every night I will wash my bed: * I will water my couch with my tears.
+
+LA: Turbátus est a furóre óculus meus: * inveterávi inter omnes inimícos meos.
+Discédite a me, omnes, qui operámini iniquitátem: * quóniam exaudívit Dóminus vocem fletus mei.
+EN: My eye is troubled through indignation: * I have grown old amongst all my enemies.
+Depart from me, all ye workers of iniquity: * for the Lord hath heard the voice of my weeping.
+
+LA: Exaudívit Dóminus deprecatiónem meam, * Dóminus oratiónem meam suscépit.
+Erubéscant, et conturbéntur veheménter omnes inimíci mei: * convertántur et erubéscant valde velóciter.
+EN: The Lord hath heard my supplication: * the Lord hath received my prayer.
+Let all my enemies be ashamed, and be very much troubled: * let them be turned back, and be ashamed very speedily.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+# Psalm 31
+
+LA: Beáti quorum remíssæ sunt iniquitátes: * et quorum tecta sunt peccáta.
+Beátus vir, cui non imputávit Dóminus peccátum, * nec est in spíritu ejus dolus.
+EN: Blessed are those whose iniquities are forgiven * and whose sins are covered.
+Blessed is the man to whom the Lord hath not imputed sin, * and in whose spirit there is no guile.
+
+LA: Quóniam tácui, inveteravérunt ossa mea, * dum clamárem tota die.
+Quóniam die ac nocte graváta est super me manus tua: * convérsus sum in ærúmna mea, dum confígitur spina.
+EN: Because I was silent my bones grew old; * whilst I cried out all the day long.
+For day and night thy hand was heavy upon me: * I am turned in my anguish, whilst the thorn is fastened.
+
+LA: Delíctum meum cógnitum tibi feci: * et injustítiam meam non abscóndi.
+Dixi: Confitébor advérsum me injustítiam meam Dómino: * et tu remisísti impietátem peccáti mei.
+EN: I have acknowledged my sin to thee, * and my injustice I have not concealed.
+I said I will confess against myself my injustice to the Lord: * and thou hast forgiven the wickedness of my sin.
+
+LA: Pro hac orábit ad te omnis sanctus, * in témpore opportúno.
+Verúmtamen in dilúvio aquárum multárum, * ad eum non approximábunt.
+EN: For this shall every one that is holy pray to thee * in a seasonable time.
+And yet in a flood of many waters, * they shall not come nigh unto him.
+
+LA: Tu es refúgium meum a tribulatióne, quæ circúmdedit me: * exsultátio mea, érue me a circumdántibus me.
+Intelléctum tibi dabo, et ínstruam te in via hac, qua gradiéris: * firmábo super te óculos meos.
+EN: Thou art my refuge from the trouble which hath encompassed me: * my joy, deliver me from them that surround me.
+I will give thee understanding, and I will instruct thee in this way, in which thou shalt go: * I will fix my eyes upon thee.
+
+LA: Nolíte fíeri sicut equus et mulus, * quibus non est intelléctus.
+In camo et freno maxíllas eórum constrínge, * qui non appróximant ad te.
+EN: Do not become like the horse and the mule, * who have no understanding.
+With bit and bridle bind fast their jaws, * who come not near unto thee.
+
+LA: Multa flagélla peccatóris, * sperántem autem in Dómino misericórdia circúmdabit.
+Lætámini in Dómino et exsultáte, justi, * et gloriámini, omnes recti corde.
+EN: Many are the scourges of the sinner, * but mercy shall encompass him that hopeth in the Lord.
+Be glad in the Lord, and rejoice, ye just, * and glory, all ye right of heart.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+# Psalm 37
+
+LA: Dómine, ne in furóre tuo árguas me, * neque in ira tua corrípias me.
+Quóniam sagíttæ tuæ infíxæ sunt mihi: * et confirmásti super me manum tuam.
+EN: Rebuke me not, O Lord, in thy indignation; * nor chastise me in thy wrath.
+For thy arrows are fastened in me: * and thy hand hath been strong upon me.
+
+LA: Non est sánitas in carne mea a fácie iræ tuæ: * non est pax óssibus meis a fácie peccatórum meórum.
+Quóniam iniquitátes meæ supergréssæ sunt caput meum: * et sicut onus grave gravátæ sunt super me.
+EN: There is no health in my flesh, because of thy wrath: * there is no peace for my bones, because of my sins.
+For my iniquities are gone over my head: * and as a heavy burden are become heavy upon me.
+
+LA: Putruérunt et corrúptæ sunt cicatríces meæ, * a fácie insipiéntiæ meæ.
+Miser factus sum, et curvátus sum usque in finem: * tota die contristátus ingrediébar.
+EN: My sores are putrified and corrupted, * because of my foolishness.
+I am become miserable, and am bowed down even to the end: * I walked sorrowful all the day long.
+
+LA: Quóniam lumbi mei impléti sunt illusiónibus: * et non est sánitas in carne mea.
+Afflíctus sum, et humiliátus sum nimis: * rugiébam a gémitu cordis mei.
+EN: For my loins are filled with illusions; * and there is no health in my flesh.
+I am afflicted and humbled exceedingly: * I roared with the groaning of my heart.
+
+LA: Dómine, ante te omne desidérium meum: * et gémitus meus a te non est abscónditus.
+Cor meum conturbátum est, derelíquit me virtus mea: * et lumen oculórum meórum, et ipsum non est mecum.
+EN: Lord, all my desire is before thee, * and my groaning is not hidden from thee.
+My heart is troubled, my strength hath left me, * and the light of my eyes itself is not with me.
+
+LA: Amíci mei, et próximi mei * advérsum me appropinquavérunt, et stetérunt.
+Et qui juxta me erant, de longe stetérunt: * et vim faciébant qui quærébant ánimam meam.
+EN: My friends and my neighbours * have drawn near, and stood against me.
+And they that were near me stood afar off: * and they that sought my soul used violence.
+
+LA: Et qui inquirébant mala mihi, locúti sunt vanitátes: * et dolos tota die meditabántur.
+Ego autem tamquam surdus non audiébam: * et sicut mutus non apériens os suum.
+EN: And they that sought evils to me spoke vain things, * and studied deceits all the day long.
+But I, as a deaf man, heard not: * and as a dumb man not opening his mouth.
+
+LA: Et factus sum sicut homo non áudiens: * et non habens in ore suo redargutiónes.
+Quóniam in te, Dómine, sperávi: * tu exáudies me, Dómine, Deus meus.
+EN: And I became as a man that heareth not: * and that hath no reproofs in his mouth.
+For in thee, O Lord, have I hoped: * thou wilt hear me, O Lord my God.
+
+LA: Quia dixi: Nequándo supergáudeant mihi inimíci mei: * et dum commovéntur pedes mei, super me magna locúti sunt.
+Quóniam ego in flagélla parátus sum: * et dolor meus in conspéctu meo semper.
+EN: For I said: Lest at any time my enemies rejoice over me: * and whilst my feet are moved, they speak great things against me.
+For I am ready for scourges: * and my sorrow is continually before me.
+
+LA: Quóniam iniquitátem meam annuntiábo: * et cogitábo pro peccáto meo.
+Inimíci autem mei vivunt, et confirmáti sunt super me: * et multiplicáti sunt qui odérunt me iníque.
+EN: For I will declare my iniquity: * and I will think for my sin.
+But my enemies live, and are stronger than I: * and they that hate me wrongfully are multiplied.
+
+LA: Qui retríbuunt mala pro bonis, detrahébant mihi: * quóniam sequébar bonitátem.
+Ne derelínquas me, Dómine, Deus meus: * ne discésseris a me.
+EN: They that render evil for good, have detracted me, * because I followed goodness.
+Forsake me not, O Lord my God: * do not thou depart from me.
+
+LA: Inténde in adjutórium meum, * Dómine, Deus, salútis meæ.
+EN: Attend unto my help, * O Lord, the God of my salvation.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+# Psalm 50
+
+LA: Miserére mei, Deus, * secúndum magnam misericórdiam tuam.
+Et secúndum multitúdinem miseratiónum tuárum, * dele iniquitátem meam.
+EN: Have mercy on me, O God, * according to thy great mercy.
+And according to the multitude of thy tender mercies * blot out my iniquity.
+
+LA: Ámplius lava me ab iniquitáte mea: * et a peccáto meo munda me.
+Quóniam iniquitátem meam ego cognósco: * et peccátum meum contra me est semper.
+EN: Wash me yet more from my iniquity, * and cleanse me from my sin.
+For I know my iniquity, * and my sin is always before me.
+
+LA: Tibi soli peccávi, et malum coram te feci: * ut justificéris in sermónibus tuis, et vincas cum judicáris.
+Ecce enim, in iniquitátibus concéptus sum: * et in peccátis concépit me mater mea.
+EN: To thee only have I sinned, and have done evil before thee: * that thou mayst be justified in thy words, and mayst overcome when thou art judged.
+For behold I was conceived in iniquities; * and in sins did my mother conceive me.
+
+LA: Ecce enim, veritátem dilexísti: * incérta et occúlta sapiéntiæ tuæ manifestásti mihi.
+Aspérges me hyssópo, et mundábor: * lavábis me, et super nivem dealbábor.
+EN: For behold thou hast loved truth: * the uncertain and hidden things of thy wisdom thou hast made manifest to me.
+Thou shalt sprinkle me with hyssop, and I shall be cleansed: * thou shalt wash me, and I shall be made whiter than snow.
+
+LA: Audítui meo dabis gáudium et lætítiam: * et exsultábunt ossa humiliáta.
+Avérte fáciem tuam a peccátis meis: * et omnes iniquitátes meas dele.
+EN: To my hearing thou shalt give joy and gladness: * and the bones that have been humbled shall rejoice.
+Turn away thy face from my sins, * and blot out all my iniquities.
+
+LA: Cor mundum crea in me, Deus: * et spíritum rectum ínnova in viscéribus meis.
+Ne proícias me a fácie tua: * et spíritum sanctum tuum ne áuferas a me.
+EN: Create a clean heart in me, O God: * and renew a right spirit within my bowels.
+Cast me not away from thy face; * and take not thy holy spirit from me.
+
+LA: Redde mihi lætítiam salutáris tui: * et spíritu principáli confírma me.
+Docébo iníquos vias tuas: * et ímpii ad te converténtur.
+EN: Restore unto me the joy of thy salvation, * and strengthen me with a perfect spirit.
+I will teach the unjust thy ways: * and the wicked shall be converted to thee.
+
+LA: Líbera me de sanguínibus, Deus, Deus salútis meæ: * et exsultábit lingua mea justítiam tuam.
+Dómine, lábia mea apéries: * et os meum annuntiábit laudem tuam.
+EN: Deliver me from blood, O God, thou God of my salvation: * and my tongue shall extol thy justice.
+O Lord, thou wilt open my lips: * and my mouth shall declare thy praise.
+
+LA: Quóniam si voluísses sacrifícium, dedíssem útique: * holocáustis non delectáberis.
+Sacrifícium Deo spíritus contribulátus: * cor contrítum, et humiliátum, Deus, non despícies.
+EN: For if thou hadst desired sacrifice, I would indeed have given it: * with burnt offerings thou wilt not be delighted.
+A sacrifice to God is an afflicted spirit: * a contrite and humbled heart, O God, thou wilt not despise.
+
+LA: Benígne fac, Dómine, in bona voluntáte tua Sion: * ut ædificéntur muri Jerúsalem.
+Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta: * tunc impónent super altáre tuum vítulos.
+EN: Deal favourably, O Lord, in thy good will with Sion; * that the walls of Jerusalem may be built up.
+Then shalt thou accept the sacrifice of justice, oblations and whole burnt offerings: * then shall they lay calves upon thy altar.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+# Psalm 101
+
+LA: Dómine, exáudi oratiónem meam: * et clamor meus ad te véniat.
+Non avértas fáciem tuam a me: * in quacúmque die tríbulor, inclína ad me aurem tuam.
+EN: Hear, O Lord, my prayer: * and let my cry come to thee.
+Turn not away thy face from me: * in the day when I am in trouble, incline thy ear to me.
+
+LA: In quacúmque die invocávero te, * velóciter exáudi me.
+Quia defecérunt sicut fumus dies mei: * et ossa mea sicut crémium aruérunt.
+EN: In what day soever I shall call upon thee, * hear me speedily.
+For my days are vanished like smoke: * and my bones are grown dry like fuel for the fire.
+
+LA: Percússus sum ut fænum, et áruit cor meum: * quia oblítus sum comédere panem meum.
+A voce gémitus mei * adhǽsit os meum carni meæ.
+EN: I am smitten as grass, and my heart is withered: * because I forgot to eat my bread.
+Through the voice of my groaning, * my bone hath cleaved to my flesh.
+
+LA: Símilis factus sum pellicáno solitúdinis: * factus sum sicut nyctícorax in domicílio.
+Vigilávi, * et factus sum sicut passer solitárius in tecto.
+EN: I am become like to a pelican of the wilderness: * I am like a night raven in the house.
+I have watched, * and am become as a sparrow all alone on the housetop.
+
+LA: Tota die exprobrábant mihi inimíci mei: * et qui laudábant me, advérsum me jurábant.
+Quia cínerem tamquam panem manducábam, * et potum meum cum fletu miscébam.
+EN: All the day long my enemies reproached me: * and they that praised me did swear against me.
+For I did eat ashes like bread, * and mingled my drink with weeping.
+
+LA: A fácie iræ et indignatiónis tuæ: * quia élevans allisísti me.
+Dies mei sicut umbra declinavérunt: * et ego sicut fænum árui.
+EN: Because of thy anger and indignation: * for having lifted me up thou hast thrown me down.
+My days have declined like a shadow, * and I am withered like grass.
+
+LA: Tu autem, Dómine, in ætérnum pérmanes: * et memoriále tuum in generatiónem et generatiónem.
+Tu exsúrgens miseréberis Sion: * quia tempus miseréndi ejus, quia venit tempus.
+EN: But thou, O Lord, endurest for ever: * and thy memorial to all generations.
+Thou shalt arise and have mercy on Sion: * for it is time to have mercy on it, for the time is come.
+
+LA: Quóniam placuérunt servis tuis lápides ejus: * et terræ ejus miserebúntur.
+Et timébunt gentes nomen tuum, Dómine, * et omnes reges terræ glóriam tuam.
+EN: For the stones thereof have pleased thy servants: * and they shall have pity on the earth thereof.
+And the Gentiles shall fear thy name, O Lord, * and all the kings of the earth thy glory.
+
+LA: Quia ædificávit Dóminus Sion: * et vidébitur in glória sua.
+Respéxit in oratiónem humílium: * et non sprevit precem eórum.
+EN: For the Lord hath built up Sion: * and he shall be seen in his glory.
+He hath had regard to the prayer of the humble: * and he hath not despised their petition.
+
+LA: Scribántur hæc in generatióne áltera: * et pópulus, qui creábitur, laudábit Dóminum:
+Quia prospéxit de excélso sancto suo: * Dóminus de cælo in terram aspéxit:
+EN: Let these things be written unto another generation: * and the people that shall be created shall praise the Lord:
+Because he hath looked forth from his high sanctuary: * from heaven the Lord hath looked upon the earth.
+
+LA: Ut audíret gémitus compeditórum: * ut sólveret fílios interemptórum:
+Ut annúntient in Sion nomen Dómini: * et laudem ejus in Jerúsalem.
+EN: That he might hear the groans of them that are in fetters: * that he might release the children of the slain:
+That they may declare the name of the Lord in Sion: * and his praise in Jerusalem;
+
+LA: In conveniéndo pópulos in unum, * et reges ut sérviant Dómino.
+Respóndit ei in via virtútis suæ: * Paucitátem diérum meórum núntia mihi.
+EN: When the people assemble together, * and kings, to serve the Lord.
+He answered him in the way of his strength: * Declare unto me the fewness of my days.
+
+LA: Ne révoces me in dimídio diérum meórum: * in generatiónem et generatiónem anni tui.
+Inítio tu, Dómine, terram fundásti: * et ópera mánuum tuárum sunt cæli.
+EN: Call me not away in the midst of my days: * thy years are unto generation and generation.
+In the beginning, O Lord, thou foundedst the earth: * and the heavens are the works of thy hands.
+
+LA: Ipsi períbunt, tu autem pérmanes: * et omnes sicut vestiméntum veteráscent.
+Et sicut opertórium mutábis eos, et mutabúntur: * tu autem idem ipse es, et anni tui non defícient.
+EN: They shall perish but thou remainest: * and all of them shall grow old like a garment:
+And as a vesture thou shalt change them, and they shall be changed. * But thou art always the selfsame, and thy years shall not fail.
+
+LA: Fílii servórum tuórum habitábunt: * et semen eórum in sǽculum dirigétur.
+EN: The children of thy servants shall continue: * and their seed shall be directed for ever.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+# Psalm 129
+
+LA: De profúndis clamávi ad te, Dómine: * Dómine, exáudi vocem meam:
+Fiant aures tuæ intendéntes, * in vocem deprecatiónis meæ.
+EN: Out of the depths I have cried to thee, O Lord: * Lord, hear my voice.
+Let thy ears be attentive * to the voice of my supplication.
+
+LA: Si iniquitátes observáveris, Dómine: * Dómine, quis sustinébit?
+Quia apud te propitiátio est: * et propter legem tuam sustínui te, Dómine.
+EN: If thou, O Lord, wilt mark iniquities: * Lord, who shall stand it.
+For with thee there is merciful forgiveness: * and by reason of thy law, I have waited for thee, O Lord.
+
+LA: Sustínuit ánima mea in verbo ejus: * sperávit ánima mea in Dómino.
+A custódia matutína usque ad noctem: * speret Israël in Dómino.
+EN: My soul hath relied on his word: * my soul hath hoped in the Lord.
+From the morning watch even until night, * let Israel hope in the Lord.
+
+LA: Quia apud Dóminum misericórdia: * et copiósa apud eum redémptio.
+Et ipse rédimet Israël, * ex ómnibus iniquitátibus ejus.
+EN: Because with the Lord there is mercy: * and with him plentiful redemption.
+And he shall redeem Israel * from all his iniquities.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+# Psalm 142
+
+LA: Dómine, exáudi oratiónem meam: áuribus pércipe obsecratiónem meam in veritáte tua: * exáudi me in tua justítia.
+Et non intres in judícium cum servo tuo: * quia non justificábitur in conspéctu tuo omnis vivens.
+EN: Hear, O Lord, my prayer: give ear to my supplication in thy truth: * hear me in thy justice.
+And enter not into judgment with thy servant: * for in thy sight no man living shall be justified.
+
+LA: Quia persecútus est inimícus ánimam meam: * humiliávit in terra vitam meam.
+Collocávit me in obscúris sicut mórtuos sǽculi: * et anxiátus est super me spíritus meus, in me turbátum est cor meum.
+EN: For the enemy hath persecuted my soul: * he hath brought down my life to the earth.
+He hath made me to dwell in darkness as those that have been dead of old: * and my spirit is in anguish within me: my heart within me is troubled.
+
+LA: Memor fui diérum antiquórum, meditátus sum in ómnibus opéribus tuis: * in factis mánuum tuárum meditábar.
+Expándi manus meas ad te: * ánima mea sicut terra sine aqua tibi.
+EN: I remembered the days of old, I meditated on all thy works: * I meditated upon the works of thy hands.
+I stretched forth my hands to thee: * my soul is as earth without water unto thee.
+
+LA: Velóciter exáudi me, Dómine: * defécit spíritus meus.
+Non avértas fáciem tuam a me: * et símilis ero descendéntibus in lacum.
+EN: Hear me speedily, O Lord: * my spirit hath fainted away.
+Turn not away thy face from me, * lest I be like unto them that go down into the pit.
+
+LA: Audítam fac mihi mane misericórdiam tuam: * quia in te sperávi.
+Notam fac mihi viam, in qua ámbulem: * quia ad te levávi ánimam meam.
+EN: Cause me to hear thy mercy in the morning; * for in thee have I hoped.
+Make the way known to me, wherein I should walk: * for I have lifted up my soul to thee.
+
+LA: Éripe me de inimícis meis, Dómine, ad te confúgi: * doce me fácere voluntátem tuam, quia Deus meus es tu.
+Spíritus tuus bonus dedúcet me in terram rectam: * propter nomen tuum, Dómine, vivificábis me, in æquitáte tua.
+EN: Deliver me from my enemies, O Lord, to thee have I fled: * teach me to do thy will, for thou art my God.
+Thy good spirit shall lead me into the right land: * for thy name’s sake, O Lord, thou wilt quicken me in thy justice.
+
+LA: Edúces de tribulatióne ánimam meam: * et in misericórdia tua dispérdes inimícos meos.
+Et perdes omnes, qui tríbulant ánimam meam: * quóniam ego servus tuus sum.
+EN: Thou wilt bring my soul out of trouble: * and in thy mercy thou wilt destroy my enemies.
+And thou wilt cut off all them that afflict my soul: * for I am thy servant.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+LA: Ant. Ne reminiscáris, Dómine, delícta nostra, vel paréntum nostrórum: neque vindíctam sumas de peccátis nostris.
+EN: Ant. Remember not, O Lord, our offences, nor those of our parents: and take not revenge of our sins.

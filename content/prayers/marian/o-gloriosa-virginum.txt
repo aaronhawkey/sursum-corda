@@ -1,0 +1,46 @@
+id: o-gloriosa-virginum
+title: O Glorious Virgin
+title_la: O gloriosa virginum; O gloriosa Domina
+category: marian
+tags: hymn
+also: Marian hymn
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: O gloriósa vírginum,
+Sublímis inter sídera,
+Qui te creávit, párvulum
+Lacténte nutris úbere.
+EN: O glorious lady! throned on high
+Above the star-illumined sky;
+Thereto ordained, thy bosom lent
+To thy Creator nourishment.
+
+LA: Quod Heva tristis ábstulit,
+Tu reddis almo gérmine:
+Intrent ut astra flébiles,
+Cæli reclúdis cárdines.
+EN: Through thy sweet offspring we receive
+The bliss once lost through hapless Eve;
+And heaven to mortals open lies
+Now thou art portal of the skies.
+
+LA: Tu Regis alti jánua
+Et aula lucis fúlgida:
+Vitam datam per Vírginem,
+Gentes redémptæ, pláudite.
+EN: Thou art the door of heaven's high King,
+Light's gateway fair and glistering;
+Life through a Virgin is restored;
+Ye ransomed nations, praise the Lord!
+
+LA: Jesu tibi sit glória,
+Qui natus es de Vírgine,
+Cum Patre, et almo Spíritu,
+In sempitérna sǽcula.
+Amen.
+EN: All honour, laud, and glory be,
+O Jesu, Virgin-born, to thee;
+All glory, as is ever meet,
+To Father and to Paraclete.
+Amen.

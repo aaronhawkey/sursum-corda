@@ -1,0 +1,41 @@
+id: de-profundis
+title: De Profundis with Prayer for the Dead
+title_la: De profundis; Fidelium Deus omnium
+category: dead
+also: Psalm 129; Psalm 130; Out of the depths; Holy Souls; Purgatory
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: De profúndis clamávi ad te, Dómine: * Dómine, exáudi vocem meam:
+Fiant aures tuæ intendéntes, * in vocem deprecatiónis meæ.
+EN: Out of the depths I have cried to thee, O Lord: * Lord, hear my voice.
+Let thy ears be attentive * to the voice of my supplication.
+
+LA: Si iniquitátes observáveris, Dómine: * Dómine, quis sustinébit?
+Quia apud te propitiátio est: * et propter legem tuam sustínui te, Dómine.
+EN: If thou, O Lord, wilt mark iniquities: * Lord, who shall stand it.
+For with thee there is merciful forgiveness: * and by reason of thy law, I have waited for thee, O Lord.
+
+LA: Sustínuit ánima mea in verbo ejus: * sperávit ánima mea in Dómino.
+A custódia matutína usque ad noctem: * speret Israël in Dómino.
+EN: My soul hath relied on his word: * my soul hath hoped in the Lord.
+From the morning watch even until night, * let Israel hope in the Lord.
+
+LA: Quia apud Dóminum misericórdia: * et copiósa apud eum redémptio.
+Et ipse rédimet Israël, * ex ómnibus iniquitátibus ejus.
+EN: Because with the Lord there is mercy: * and with him plentiful redemption.
+And he shall redeem Israel * from all his iniquities.
+
+LA: V. Réquiem ætérnam dona eis, Dómine.
+R. Et lux perpétua lúceat eis.
+EN: V. Eternal rest grant unto them, O Lord.
+R. And let perpetual light shine upon them.
+
+LA: Orémus.
+Fidélium, Deus, ómnium Cónditor et Redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur:
+Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+EN: Let us pray.
+O God, who art thyself at once the Maker and the Redeemer of all thy faithful ones, grant unto the souls of thy servants and handmaids remission of all their sins, making of our entreaties unto our great Father a mean whereby they may have that forgiveness which they have ever hoped for.
+Who livest and reignest with God the Father in the unity of the Holy Spirit, God, world without end.
+R. Amen.

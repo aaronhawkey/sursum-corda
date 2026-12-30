@@ -1,0 +1,17 @@
+Sursum Corda, a missal for KOReader: installing by USB
+
+You need KOReader (https://koreader.rocks) on the device already.
+
+1. Connect the device to a computer and find KOReader's folder:
+     Kindle      koreader
+     Kobo        .adds/koreader   (a hidden folder)
+     PocketBook  applications/koreader
+     Android     koreader
+2. Copy the folder "sursumcorda.koplugin" into the folder "plugins" that is inside KOReader's folder.
+3. Copy the folder "missal" into KOReader's folder itself, next to "plugins".
+4. Eject the device and restart KOReader. In the top menu, "Sursum Corda" is first in the last tab.
+
+Leave out step 3 if you would rather have the app download the texts over Wi-Fi.
+
+Do not drag the whole "plugins" folder over: some computers replace a folder instead of adding to it.
+For the same reason, update from inside the app: the menu at its top left, "Download and update".

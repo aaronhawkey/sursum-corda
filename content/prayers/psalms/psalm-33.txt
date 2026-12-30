@@ -1,0 +1,67 @@
+id: psalm-33
+title: Psalm 33: I will bless the Lord
+title_la: Benedicam Dominum
+category: psalms
+also: Psalm 34 (Hebrew numbering); Taste and see
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Benedícam Dóminum in omni témpore: * semper laus ejus in ore meo.
+In Dómino laudábitur ánima mea: * áudiant mansuéti, et læténtur.
+EN: I will bless the Lord at all times, * his praise shall be always in my mouth.
+In the Lord shall my soul be praised: * let the meek hear and rejoice.
+
+LA: Magnificáte Dóminum mecum: * et exaltémus nomen ejus in idípsum.
+Exquisívi Dóminum, et exaudívit me: * et ex ómnibus tribulatiónibus meis erípuit me.
+EN: O magnify the Lord with me; * and let us extol his name together.
+I sought the Lord, and he heard me; * and he delivered me from all my troubles.
+
+LA: Accédite ad eum, et illuminámini: * et fácies vestræ non confundéntur.
+Iste pauper clamávit, et Dóminus exaudívit eum: * et de ómnibus tribulatiónibus ejus salvávit eum.
+EN: Come ye to him and be enlightened: * and your faces shall not be confounded.
+This poor man cried, and the Lord heard him: * and saved him out of all his troubles.
+
+LA: Immíttet Ángelus Dómini in circúitu timéntium eum: * et erípiet eos.
+Gustáte, et vidéte quóniam suávis est Dóminus: * beátus vir, qui sperat in eo.
+EN: The Angel of the Lord shall encamp round about them that fear him: * and shall deliver them.
+O taste, and see that the Lord is sweet: * blessed is the man that hopeth in him.
+
+LA: Timéte Dóminum, omnes sancti ejus: * quóniam non est inópia timéntibus eum.
+Dívites eguérunt et esuriérunt: * inquiréntes autem Dóminum non minuéntur omni bono.
+EN: Fear the Lord, all ye his saints: * for there is no want to them that fear him.
+The rich have wanted, and have suffered hunger: * but they that seek the Lord shall not be deprived of any good.
+
+LA: Veníte, fílii, audíte me: * timórem Dómini docébo vos.
+Quis est homo qui vult vitam: * díligit dies vidére bonos?
+EN: Come, children, hearken to me: * I will teach you the fear of the Lord.
+Who is the man that desireth life: * who loveth to see good days?
+
+LA: Próhibe linguam tuam a malo: * et lábia tua ne loquántur dolum.
+Divérte a malo, et fac bonum: * inquíre pacem, et perséquere eam.
+EN: Keep thy tongue from evil, * and thy lips from speaking guile.
+Turn away from evil and do good: * seek after peace and pursue it.
+
+LA: Óculi Dómini super justos: * et aures ejus in preces eórum.
+Vultus autem Dómini super faciéntes mala: * ut perdat de terra memóriam eórum.
+EN: The eyes of the Lord are upon the just: * and his ears unto their prayers.
+But the countenance of the Lord is against them that do evil things: * to cut off the remembrance of them from the earth.
+
+LA: Clamavérunt justi, et Dóminus exaudívit eos: * et ex ómnibus tribulatiónibus eórum liberávit eos.
+Juxta est Dóminus iis, qui tribuláto sunt corde: * et húmiles spíritu salvábit.
+EN: The just cried, and the Lord heard them: * and delivered them out of all their troubles.
+The Lord is nigh unto them that are of a contrite heart: * and he will save the humble of spirit.
+
+LA: Multæ tribulatiónes justórum: * et de ómnibus his liberábit eos Dóminus.
+Custódit Dóminus ómnia ossa eórum: * unum ex his non conterétur.
+EN: Many are the afflictions of the just; * but out of them all will the Lord deliver them.
+The Lord keepeth all their bones, * not one of them shall be broken.
+
+LA: Mors peccatórum péssima: * et qui odérunt justum, delínquent.
+Rédimet Dóminus ánimas servórum suórum: * et non delínquent omnes qui sperant in eo.
+EN: The death of the wicked is very evil: * and they that hate the just shall be guilty.
+The Lord will redeem the souls of his servants: * and none of them that trust in him shall offend.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

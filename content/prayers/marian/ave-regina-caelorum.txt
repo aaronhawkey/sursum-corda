@@ -1,0 +1,35 @@
+id: ave-regina-caelorum
+title: Hail, O Queen of Heaven
+title_la: Ave Regina caelorum
+category: marian
+also: Marian antiphon; Lent
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Ave, Regína cælórum,
+Ave, Dómina Angelórum:
+Salve radix, salve porta,
+Ex qua mundo lux est orta:
+EN: Hail, O Queen of heaven, enthroned!
+Hail, by Angels Mistress owned!
+Root of Jesse, Gate of morn,
+Whence the world's true Light was born:
+
+LA: Gaude, Virgo gloriósa,
+Super omnes speciósa,
+Vale, o valde decóra,
+Et pro nobis Christum exóra.
+EN: Glorious Virgin, joy to thee,
+Loveliest whom in heaven they see:
+Fairest thou, where all are fair,
+Plead with Christ our sins to spare.
+
+LA: V. Dignáre me laudáre te, Virgo sacráta.
+R. Da mihi virtútem contra hostes tuos.
+EN: V. Allow me to praise thee, holy Virgin.
+R. Give me strength against thine enemies.
+
+LA: Orémus.
+Concéde, miséricors Deus, fragilitáti nostræ præsídium; ut, qui sanctæ Dei Genetrícis memóriam ágimus; intercessiónis ejus auxílio, a nostris iniquitátibus resurgámus. Per eúmdem Christum Dóminum nostrum. Amen.
+EN: Let us pray.
+Grant, O merciful God, to our weak natures thy protection, that we who commemorate the holy Mother of God may, by the help of her intercession, arise from our iniquities. Through the same Christ our Lord. Amen.

@@ -1,0 +1,80 @@
+id: veni-sancte-spiritus
+title: Come, Holy Ghost
+title_la: Veni Sancte Spiritus
+category: holy-ghost
+tags: hymn
+also: Golden Sequence; Pentecost
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Veni, Sancte Spíritus,
+et emítte cǽlitus
+lucis tuæ rádium.
+EN: Holy Spirit! Lord of light!
+From Thy clear celestial height,
+Thy pure, beaming radiance give:
+
+LA: Veni, pater páuperum;
+veni, dator múnerum;
+veni, lumen córdium.
+EN: Come, Thou, Father of the poor!
+Come, with treasures which endure!
+Come, Thou light of all that live!
+
+LA: Consolátor óptime,
+dulcis hospes ánimæ,
+dulce refrigérium.
+EN: Thou of all consolers best,
+Visiting the troubled breast,
+Dost refreshing peace bestow:
+
+LA: In labóre réquies,
+in æstu tempéries,
+in fletu solácium.
+EN: Thou in toil art comfort sweet;
+Pleasant coolness in the heat;
+Solace in the midst of woe.
+
+LA: O lux beatíssima,
+reple cordis íntima
+tuórum fidélium.
+EN: Light immortal! Light divine!
+Visit Thou these hearts of Thine,
+And our inmost being fill.
+
+LA: Sine tuo númine
+nihil est in hómine,
+nihil est innóxium.
+EN: If Thou take Thy grace away,
+Nothing pure in man will stay;
+All his good is turn’d to ill.
+
+LA: Lava quod est sórdidum,
+riga quod est áridum,
+sana quod est sáucium.
+EN: Heal our wounds - our strength renew;
+On our dryness pour Thy dew;
+Wash the stains of guilt away:
+
+LA: Flecte quod est rígidum,
+fove quod est frígidum,
+rege quod est dévium.
+EN: Bend the stubborn heart and will;
+Melt the frozen, warm the chill;
+Guide the steps that go astray.
+
+LA: Da tuis fidélibus,
+in te confidéntibus,
+sacrum septenárium.
+EN: Thou, on those who evermore
+Thee confess and Thee adore,
+In Thy sevenfold gifts descend.
+
+LA: Da virtútis méritum,
+da salútis éxitum,
+da perénne gáudium.
+Amen. Allelúja.
+EN: Give them comfort when they die;
+Give them life with Thee on high;
+Give them joys which never end.
+Amen. Alleluia.

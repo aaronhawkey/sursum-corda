@@ -1,0 +1,30 @@
+id: psalm-127
+title: Psalm 127: Blessed are all they that fear the Lord
+title_la: Beati omnes
+category: psalms
+also: Psalm 128 (Hebrew numbering); Family; Marriage
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Beáti, omnes, qui timent Dóminum, * qui ámbulant in viis ejus.
+Labóres mánuum tuárum quia manducábis: * beátus es, et bene tibi erit.
+EN: Blessed are all they that fear the Lord: * that walk in his ways.
+For thou shalt eat the labours of thy hands: * blessed art thou, and it shall be well with thee.
+
+LA: Uxor tua sicut vitis abúndans, * in latéribus domus tuæ.
+Fílii tui sicut novéllæ olivárum, * in circúitu mensæ tuæ.
+EN: Thy wife as a fruitful vine, * on the sides of thy house.
+Thy children as olive plants, * round about thy table.
+
+LA: Ecce, sic benedicétur homo, * qui timet Dóminum.
+Benedícat tibi Dóminus ex Sion: * et vídeas bona Jerúsalem ómnibus diébus vitæ tuæ.
+EN: Behold, thus shall the man be blessed * that feareth the Lord.
+May the Lord bless thee out of Sion: * and mayst thou see the good things of Jerusalem all the days of thy life.
+
+LA: Et vídeas fílios filiórum tuórum, * pacem super Israël.
+EN: And mayst thou see thy children’s children, * peace upon Israel.
+
+LA: V. Glória Patri, et Fílio, et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+EN: V. Glory be to the Father, and to the Son, and to the Holy Ghost.
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.

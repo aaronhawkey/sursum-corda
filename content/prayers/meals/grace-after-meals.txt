@@ -1,0 +1,18 @@
+id: grace-after-meals
+title: Grace After Meals
+title_la: Agimus tibi gratias
+category: meals
+tags: basic
+also: We give thee thanks almighty God for all thy benefits
+source: Divinum Officium (github.com/DivinumOfficium/divinum-officium)
+licence: MIT (Divinum Officium)
+
+LA: Agimus tibi gratias omnipotens Deus, pro universis beneficiis tuis : Qui vivis et regnas in sæcula sæculorum.
+R. Amen.
+EN: We give thee thanks, almighty God, for all thy benefits: who livest and reignest world without end.
+R. Amen.
+
+LA: V. Fidélium ánimæ per misericórdiam Dei requiéscant in pace.
+R. Amen.
+EN: V. May the souls of the faithful, through the mercy of God, rest in peace.
+R. Amen.
