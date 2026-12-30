@@ -9,7 +9,7 @@ missal-full.zip (the app and all texts, for installing by USB). Same input, same
 import argparse, hashlib, json, os, re, sys, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLUGIN = ROOT + "/plugin/sursumcorda.koplugin"
-PAGE = "https://github.com/aaronhawkey/sursumcorda.koplugin/releases/latest"
+PAGE = "https://github.com/aaronhawkey/sursum-corda/releases/latest"
 PACKS = [("prayers", "Prayers and devotionals", ("prayers", "devotionals", "licences"), ("prayers", "devotionals")),
          ("calendar", "Latin Mass and Hours", ("mass", "hours"), ("mass", "hours")),
          ("chant", "Chant", ("chant",), ("chant",))]

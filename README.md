@@ -13,7 +13,7 @@ A missal and prayer book for e-readers that run [KOReader](https://koreader.rock
 ## Install
 
 1. Install [KOReader](https://github.com/koreader/koreader/wiki) if you don't have it. It was tested with v2026.07.1.
-2. Download `sursumcorda.koplugin.zip` from the [latest release](https://github.com/aaronhawkey/sursumcorda.koplugin/releases/latest) and unzip it.
+2. Download `sursumcorda.koplugin.zip` from the [latest release](https://github.com/aaronhawkey/sursum-corda/releases/latest) and unzip it.
 3. Connect the device by USB and copy the folder `sursumcorda.koplugin` into KOReader's `plugins` folder: `koreader/plugins` on a Kindle, `.adds/koreader/plugins` on a Kobo.
 4. Restart KOReader. Open the top menu; **Sursum Corda** is first in the last tab. Tap **Download the missal** (about 70 MB, or 46 MB without chant). Allow about 300 MB of free space.
 
@@ -25,7 +25,7 @@ The calendar runs to 31 December 2027. The app reminds you when it is about to e
 
 ## Please know
 
-- This is a volunteer project, not an official liturgical book, and has no Church approval. The texts and chant have **not** been proofread against a printed missal. If something is wrong, please [open an issue](https://github.com/aaronhawkey/sursumcorda.koplugin/issues) with the date and the part of the Mass.
+- This is a volunteer project, not an official liturgical book, and has no Church approval. The texts and chant have **not** been proofread against a printed missal. If something is wrong, please [open an issue](https://github.com/aaronhawkey/sursum-corda/issues) with the date and the part of the Mass.
 - It has been used on one Kindle so far. Reports from other devices are welcome.
 - The bishops' site sometimes refuses the app. It then stops and says so; everything else keeps working.
 

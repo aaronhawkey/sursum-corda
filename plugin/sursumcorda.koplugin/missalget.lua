@@ -19,7 +19,7 @@ local T = ffiUtil.template
 
 local Get = {
     VERSION = "1.0.0", -- same as in _meta.lua
-    URL = "https://github.com/aaronhawkey/sursumcorda.koplugin/releases/latest/download/",
+    URL = "https://github.com/aaronhawkey/sursum-corda/releases/latest/download/",
     CLUSTER = 32 * 1024, -- space a small file takes on a FAT drive, at worst
     REMIND = 45,         -- days before the end of the calendar
     pid = nil,
